@@ -1,0 +1,29 @@
+﻿FORMAT: MPOV/NotebookPOV/BoardPOV
+
+
+HOOK
+* [Visuals]: A close-up shot of a white dry-erase board. A hand holding a black marker points to "14%" written next to "PVT BANK". The camera pans slightly. The "Oolka" logo is visible in the top right corner.
+* [Dialogue]: "14% का लोन लेने आप सीधा प्राइवेट बैंक चले जाते हो"
+* [SFX]: The sound of a marker squeaking on a whiteboard.
+* [Text on Screen]: "14% का लोन लेने", "सीधा प्राइवेट", "बैंक चले जाते", "हो"
+STORY
+* [Visuals]: The hand moves down the whiteboard, drawing a red arrow pointing left from "14%" and another red arrow from "6%" next to "GOVT". The hand then writes "??".
+* [Dialogue]: "पर तुम्हें पता ही नहीं है कि गवर्नमेंट स्कीम्स में तुम्हें 6% पे भी लोन मिल सकता है।"
+* [SFX]: Continued sound of marker writing.
+* [Text on Screen]: "पर तुम्हें", "पता ही नहीं है", "कि गवर्नमेंट", "स्कीम्स में तुम्हें", "6% पे भी लोन मिल", "सकता है"
+BRIDGE
+* [Visuals]: The hand circles the words "INFO" and "CHECK" in red marker, then draws a green line pointing to the right, starting to write the solution.
+* [Dialogue]: "यह सब चेक कहां होगा? एक ऐप बताता हूं, उल्का।"
+* [SFX]: Marker squeaking sounds.
+* [Text on Screen]: "यह सब चेक", "कहां होगा एक ऐप", "बताता हूं Oolka"
+PRODUCT
+* [Visuals]: The hand writes "OOLKA" in a box with a blue marker, then adds "1st AI FINANCIAL APP" below it. It draws an arrow down to a box labeled "AI PLUS", then draws lines branching out. The hand writes "CIBIL SCORE", draws a box labeled "BANK" with a numbered list "1. 2. 3. 4.", circles "INTEREST RATE", writes "AUTO-EMAIL", and finally writes "3 DAYS" in a box and "APPROVE".
+* [Dialogue]: "ये इंडिया का पहला एआई पावर्ड फाइनेंशियल ऐप है। इसका एक बेस्ट फीचर बताता हूं, उल्का एआई प्लस। चाहे तुम्हारा जो भी सिबिल स्कोर हो, यह तुम्हारे लिए घर बैठे लोन के लिए सारे बैंक्स के ऑप्शंस बता देगा। इतना ही नहीं, यह बैंक से तुम्हारा इंटरेस्ट कम कराएगा, खुद ही डॉक्यूमेंट्स और मेल भेजकर तुम्हारा लोन 3 दिन में अप्रूव कराएगा।"
+* [SFX]: Continuous, fast-paced marker writing sounds.
+* [Text on Screen]: "यह इंडिया का पहला", "Ai powered financial", "app है इसका एक", "बेस्ट फीचर बताता", "हूं oolka ai plus", "चाहे तुम्हारा जो भी", "सिबिल स्कोर", "हो यह तुम्हारे", "लिए घर बैठे लोन", "के लिए सारे बैंक", "के ऑप्शंस बता", "देगा इतना ही नहीं", "यह बैंक से तुम्हारा", "इंटरेस्ट कम कराएगा", "खुद ही डॉक्यूमेंट्स", "और मेल भेजकर तुम्हारा", "लोन 3 दिन में approved", "कराएगा"
+CTA (Call to Action)
+* [Visuals]: The whiteboard is replaced by a digital graphic showing a smartphone screen with the Oolka logo. Text above the phone reads "Your 24/7 CIBIL Expert" and "Oolka AI Plus". Below the phone is a "Download Now!" button and a "GET IT ON Google Play" badge.
+* [Dialogue]: "डाउनलोड करो उल्का और अपना पैसा बचाओ।"
+* [SFX]: None.
+* [Text on Screen]: "डाउनलोड करो उल्का और अपना पैसा बचाओ"
+*

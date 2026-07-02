@@ -1,0 +1,27 @@
+﻿FORMAT: AI
+
+
+HOOK
+* [Visuals]: The scene opens with a CGI/AI-animated, demonic-looking train engine stationing on tracks under a grey, cloudy sky. The engine features large curved horns, a singular giant green eye in the center, a mouth full of sharp teeth below the word "LOAN," and it puffs out thick dark smoke. A logo labeled "Oolka" is visible in the top-right corner.
+* [Dialogue]: "मैं हूँ लोन, जिसे तूने पिछले साल बंद किया था, लेकिन तेरी क्रेडिट रिपोर्ट पर अभी भी ज़िंदा हूँ।"
+* [SFX]: The deep, monstrous voice of the train speaks over a dramatic, suspenseful musical score. The train engine sounds a loud, echoing horn blow as it threatens the viewer.
+* [Text on Screen]: "LOAN KHATAM KIYA, PHIR BHI ACTIVE? 🤫"
+STORY
+* [Visuals]: The camera cuts to a sad young man in a blue button-down shirt standing on train tracks, holding an envelope with a bright red stamp that says "REJECTED." He turns around in terror as the demonic engine rushes towards him, with the word "ACTIVE" flashing beneath the "LOAN" banner on its front.
+* [Dialogue]: (No speech, only sound effects and music)
+* [SFX]: Loud, realistic sound of a train engine racing along tracks. The dramatic music builds in intensity.
+BRIDGE
+* [Visuals]: As the train closes in, a man in a sharp blue corporate suit wearing a realistic owl mask suddenly flies horizontally into the frame, snatching the young man out of harm's way. Water or steam splashes up dramatically around the tracks as they dodge the train. The owl-man safely lands on the tracks with the young man and immediately holds up a smartphone displaying a credit score screen showing a rating of "722".
+* [Dialogue]: "ख़त्म! जिसे आप हमेशा की समस्या समझ रहे थे, उल्का उसे अभी ठीक कर देगा।"
+* [SFX]: A dynamic swoosh and splash effect when the owl-man rescues the man. The music seamlessly transitions from suspenseful to a more rhythmic, informative corporate tech beat.
+PRODUCT
+* [Visuals]: The video transitions to a full-screen mobile app walkthrough. The Oolka app interface is displayed, navigating from "AI Powered Credit Score Tools" into an option labeled "Loan marked overdue". An arrow points at a fix button. The screen shifts to a chat interface with an AI assistant named "Dhruva," which quickly drafts and logs an automated dispute letter to the bank. The scene briefly cuts back to the demonic train engine being struck by crackling blue lightning bolts, destroying it completely.
+* [Dialogue]: "देखिए, यह पुराना लोन आपकी रिपोर्ट पर अब भी एक्टिव दिख रहा है। उल्का ने इसकी पहचान कर ली है और बैंक को ईमेल भेजने की प्रक्रिया शुरू कर दी है।"
+* [Monster Train Voice]: "यह कैसे हो सकता है?!"
+* [SFX]: Digital notification ticks, automated app interface sound effects, followed by a dramatic crash and explosion of lightning as the monster train is vanquished.
+CTA (Call to Action)
+* [Visuals]: The camera cuts to a joyful young man sitting inside a new car, proudly holding up his phone to show an approved credit score of "760" and a "LOAN APPROVED" banner. The video concludes with a solid royal blue screen featuring the central white Oolka logo asset and a promotional caption box.
+* [Dialogue]: "मेरा स्कोर 640 से 760 हो गया और कार लोन भी अप्रूव हो गया। 70 लाख से ज़्यादा भारतीय उल्का पर भरोसा करते हैं। अपनी रिपोर्ट ठीक कराइए उल्का से। अमीरों वाली अक्लमंदी अब आपके पास।"
+* [SFX]: Upbeat, motivating promotional background music swells into a clean audio brand logo finish.
+* [Text on Screen]: "Oolka 24x7 Credit Score Expert", "theek karaie".
+*

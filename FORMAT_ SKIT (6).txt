@@ -1,0 +1,43 @@
+﻿FORMAT: SKIT
+HOOK
+* [Visuals]: Medium shot of a woman in a green traditional outfit sitting on a white scooter parked next to a roadside sign that says "M&D Pizza Restaurant". A man dressed as a laborer in a white kurta-pyjama with a white cloth around his neck stands next to her, holding a metal tiffin box. The camera cuts to a close-up of the man as he speaks, then back to the woman.
+* [Dialogue]:
+   * Woman: "ए भाई मज़दूर, 6 फ़ीट गहरा गड्डा खोदने के कितने पैसे लेगा?"
+   * Man: "ठीक है मैडम खोद दूंगा, ₹800 लूंगा।"
+   * Woman: "चल ठीक है, ₹800 ही ले लिए। अपनी साइकिल उठाओ और मेरे पीछे-पीछे आ जाओ।"
+   * Man: "ठीक है मैडम।"
+* [SFX]: Loud scooter horn sound at the very beginning. Upbeat background music starts playing.
+STORY
+* [Visuals]: The woman rides her scooter down a tree-lined road. Suddenly, a large black Mahindra Thar SUV approaches quickly from behind and honks aggressively, pulling up right next to her scooter. The woman looks over, visibly shocked. The camera cuts to the man leaning out of the Thar window, smiling confidently—revealing he is the same person. The camera cuts back to the woman, who reacts with an exaggerated expression of astonishment.
+* [Dialogue]:
+   * Man: "अरे मैडम! मैं कह रहा हूँ तुम्हारी गली में मेरी थार चली जाएगी ना?"
+   * Woman: "मतलब तुमने मज़दूरी कर करके थार ले ली?!"
+   * Man: "अरे मैडम, ये थार तो मैंने लोन पे ली है।"
+   * Woman: "अच्छा! तुझे मज़दूर को लोन मिल गया और मुझे लोन नहीं मिल रहा, मेरा क्रेडिट स्कोर तो इतना ख़राब है!"
+* [SFX]: Loud car horn, tire screeching sound as the Thar pulls up. A dramatic comedic sound effect plays when the woman acts surprised.
+BRIDGE
+* [Visuals]: Medium close-up of the man in his Thar looking at the woman. The camera switches to the woman on her scooter looking confused and frustrated. The man gestures with his hand, asking for her mobile phone. She reaches into her pocket and hands it over to him.
+* [Dialogue]:
+   * Man: "अरे तो मैडम, आपने 'उल्का' (Oolka) पे चेक करा?"
+   * Woman: "उल्का?! ये क्या है?"
+   * Man: "लाओ मैडम अपना फ़ोन दिखाओ, मैं बताता हूँ।"
+   * Woman: "ठीक है... ये लो।"
+* [SFX]: Fast transitional swoosh sound effect as she passes the phone.
+* [Text on Screen]: "Oolka" logo graphic appears on screen when the man mentions it.
+PRODUCT
+* [Visuals]: Close-up shot of the smartphone screen showing the Oolka app interface. The man speaks into the phone's voice assistant feature. The screen shows the credit score screen transforming and opening a chat interface with an AI assistant named "Dhruva". The screen shows automated typing, an email being drafted to a bank, and the credit score graphic rising from 450 up to 801 (Excellent). Cut to a shot of the man and woman standing by the Thar looking at the phone together, then smiling happily.
+* [Dialogue]:
+   * Man: "अरे मैडम, तुम्हारा क्रेडिट स्कोर तो बहुत ख़राब है!"
+   * Woman: "तो ये कैसे सही होगा भैया?"
+   * Man: "रुको एक मिनट, उल्का से पूछता हूँ। हे उल्का! सबा का क्रेडिट स्कोर कम क्यों है?"
+   * AI Voice: "मैंने आपकी क्रेडिट प्रोफाइल देखी, आपका स्कोर 450 है। पर आपके पुराने लोन ओवरड्यू हैं जिस पर टोटल ब्याज अब 50% से ज़्यादा हो गया है। मैं लेंडर को मेल भेज के इसे नेगोशिएट करता हूँ जिससे हो सकता है मल्टीपल EMI का ऑप्शन मिल जाए और सिर्फ़ प्रिंसिपल अमाउंट पे करने से लोन क्लियर हो जाएगा और NOC मिल जाएगी। आपका स्कोर भी 800+ हो सकता है और आगे लोन मिलने में आसानी होगी।"
+   * Man: "ये देखो मैडम, अब तुम्हारा क्रेडिट स्कोर उल्का से बढ़ेगा। अब तुम घर, कार, बाइक, लोन कुछ भी कर सकती हो!"
+   * Woman: "ठीक है, अब मैं लोन लूंगी!"
+* [SFX]: Digital notification chime, typing sound effects, and a triumphant success sound effect when the credit score shoots up to 801. Wholesome, positive music builds up.
+* [Text on Screen]: Mobile app layout displaying "Oolka AI Powered Credit Score Tools", "Dhruva AI chat interface", and automated negotiation emails.
+CTA (Call to Action)
+* [Visuals]: Close-up shot of the man leaning out of the Thar window, looking directly into the camera, pointing forward with an encouraging smile.
+* [Dialogue]:
+   * Man: "तो गाइज़, आप किस बात का वेट कर रहे हो? आप भी डाउनलोड करो 'उल्का' (Oolka) ऐप!"
+* [SFX]: Upbeat, concluding marketing background music swell.
+* [Text on Screen]: Oolka App Logo with a "Download Now" prompt.

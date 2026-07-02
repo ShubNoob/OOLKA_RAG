@@ -1,0 +1,40 @@
+﻿OOLKA – One Pager Summary
+Oolka is an AI-powered loan and credit management app built for everyday Indian users. It simplifies complex banking tasks by using its AI assistant, Dhruva, to handle activities like improving credit scores, managing loans, detecting fraud, and communicating with banks. It acts as a personal financial assistant, helping users take control of their financial health without needing deep financial knowledge.
+Core Value Proposition
+* One app to manage all loans and credit-related activities
+* AI handles bank communication, disputes, and requests
+* Helps improve credit score with actionable steps
+* Saves time, reduces stress, and lowers financial costs
+Key Features
+* Credit score analysis and improvement plan
+* Interest rate reduction requests to banks
+* Loan settlement support without major credit damage
+* Unified dashboard for all loans, EMIs, and due dates
+* Fake loan detection and dispute handling
+* Loan consolidation for lower EMIs
+* Smart loan recommendations based on eligibility
+* Support for recovery agent harassment
+* NOC tracking and loan closure assistance
+* End-to-end CIBIL dispute resolution
+Target Audience
+* Individuals managing multiple loans and EMIs
+* Users with low credit scores or loan rejections
+* Salaried professionals and small business owners
+* First-time borrowers planning future loans
+* Users facing fraud, incorrect credit entries, or recovery pressure
+* People looking for a simple, guided financial management solution
+Problems It Solves
+* High interest rates due to poor credit score
+* Lack of clarity in dealing with banks
+* Missed EMIs and poor loan tracking
+* Hidden errors in credit reports
+* Fraudulent loans and identity misuse
+* Harassment from recovery agents
+* Difficulty in closing loans and obtaining NOCs
+Why Oolka Stands Out
+* Goes beyond tracking by taking action on behalf of users
+* AI-driven execution, not just insights
+* Simple, user-friendly experience designed for Indian users
+* Combines financial expertise and automation in one platform
+Positioning Line
+Your AI-powered financial assistant that manages loans, fixes credit, and handles banks for you.

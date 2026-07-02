@@ -1,0 +1,48 @@
+﻿FORMAT: SKIT
+HOOK
+* [Visuals]: A man wearing a black shirt, jeans, and sunglasses (Jijaji) walks through a metal residential gate into a courtyard, confidently carrying a red plastic chair on his shoulder. His brother-in-law (Sala), wearing a white and grey panelled shirt, walks beside him looking completely bewildered.
+* [Dialogue]:
+   * Sala: "आओ जीजाजी आओ। अरे ये कुर्सी कहाँ से लेके आए हो?"
+   * Jijaji: "घर से लाया हूँ। कहाँ से लाएगा क्या मतलब है, चोरी करके लाया हूँ क्या? सालो पिछली बार बैठने को चेयर नहीं दी तुमने। अपनी खुद की ले आया मैं तो। गरीब जीजा हूँ, लोन मेरे हो नहीं रहे। क्या पता तुम बैठने को दो या ना दो।"
+* [SFX]: Light, comedic background music playing.
+* [Text on Screen]: A permanent text card at the top center reads: "जीजाजी फिर से आए है" (Jijaji has come again).
+STORY
+* [Visuals]: Jijaji sits down on his red plastic chair in the courtyard with a plate of food on his lap. He breaks off a piece of roti, looking deeply unsatisfied with the home-cooked meal. Sala stands in front of him trying to placate his dramatic complaints. Suddenly, the father-in-law (Sasur) steps out of the main door wearing a white shirt, glasses, and a colorful traditional Rajasthani turban. Sala mentions a new car purchase, sparking jealousy and passive-aggressive remarks from Jijaji.
+* [Dialogue]:
+   * Jijaji: "ओहो दाल बना दी क्या? चलो दाल तो मैं खाता ही नहीं, पास ही में होटल है वहाँ खा लेंगे।"
+   * Sala: "नहीं नहीं जीजाजी मैं दूसरी बनवा देता हूँ आपके लिए।"
+   * Jijaji: "नहीं अब क्या बनवा दोगे फिर आप? पहले ही बनवा देते वो तो। बाहर खा लेंगे।"
+   * Sala: "जीजाजी बेइज्जती हो जाएगी समझो बात को। पहले कौन से इज्जत के झंडे झूल रहे हैं।"
+   * Jijaji: "मटर पनीर और शाही पनीर बनवाओ। चलो।"
+   * Sasur: "ओहो जवाँई जी आ गए क्या? जवाँई जी राम राम!"
+   * Jijaji: "हाँ राम राम पापा जी।"
+   * Sala: "जीजाजी नई गाड़ी ली है पापा ने।"
+   * Jijaji: "अच्छा, नई गाड़ी ली है क्या? क्या पता भाई 5-7 दिन पहले पापा जी से मैंने 5-7 लाख रुपये उधार मांगे थे, तब तो बोल रहे थे हमारा हाथ बहुत ज्यादा टाइट है। हाँ बच्चे के लिए तो हाथ खुल ही जाता है भाई, समझ रहा हूँ बात को मैं।"
+   * Sasur: "अरे नहीं जवाँई जी आपको गलतफहमी हो गई। हमारे पास भी पैसा नहीं है, हमने खुद ने लोन लेके गाड़ी ली है।"
+   * Jijaji: "लोन लिया है? आपका लोन कैसे हो गया? मेरा लोन तो 4-5 बारी रिजेक्ट हो गया, मेरा खुद का लोन नहीं हो रहा।"
+* [SFX]: Playful family drama background score continuing.
+* [Text on Screen]: "जीजाजी फिर से आए है"
+BRIDGE
+* [Visuals]: Sasur smiles tolerantly, folding his hands to explain the reality of the situation. Jijaji lowers his defenses, his sarcastic expression turning into genuine curiosity.
+* [Dialogue]:
+   * Sasur: "ओहो जवाँई जी आपका क्रेडिट स्कोर कम है, इसलिए लोन रिजेक्ट हो रहे हैं आपके बारी-बारी।"
+   * Jijaji: "अच्छा?"
+   * Sasur: "मेरा खुद का स्कोर 800 से कम था, और मैंने 800 से प्लस कर लिया... ओल्का ऐप यूज़ करके।"
+* [SFX]: A subtle digital transition chime as the solution is introduced.
+* [Text on Screen]: "जीजाजी फिर से आए है". A blue circular Oolka brand logo appears in the top-right corner.
+PRODUCT
+* [Visuals]: Sasur holds up his mobile screen showing the Oolka application. A high-quality digital mobile screen recording overlay slides into view, showcasing features within the Oolka app dashboard like "Report Summary", "Active Accounts", and "Credit Score Improvement Plan". The video cuts between Sasur explaining and close-ups of the app interface.
+* [Dialogue]:
+   * Sasur: "ओल्का का एआई फीचर पूरी क्रेडिट रिपोर्ट देख के और अपने को हिंदी में समझा देता है कि कितने लोन चल रहे हैं और आगे कौन सा लोन लेना चाहिए। और तो और क्रेडिट स्कोर बढ़ाने के स्टेप्स भी देता है।"
+   * Jijaji: "सिबिल रिपोर्ट एनालिसिस, एआई डेब्ट हीलिंग, स्टेटमेंट का नेगोशिएशन करना, बैंक को ईमेल करना, ये सारे काम वो खुद करता है।"
+   * Sasur: "आपको तो सिर्फ ओल्का ऐप डाउनलोड करनी है।"
+* [SFX]: Upbeat, instructional tech background music. Clean haptic 'click' sounds accompany screen changes on the phone overlay.
+* [Text on Screen]: "जीजाजी फिर से आए है" alongside the Oolka brand logo. Interface texts on the phone mockup show "Report Summary", "Active Accounts", and "Enquiries".
+CTA (Call to Action)
+* [Visuals]: Jijaji smiles cheekily at Sasur while holding his phone, delivering a funny final remark. Sasur smiles back. Both then turn their attention completely toward the viewer, breaking the fourth wall to point directly at the camera.
+* [Dialogue]:
+   * Jijaji: "इतनी अच्छी इंफॉर्मेशन दे रहे हो पापा जी, दहेज़ में भी कुछ देना चाहिए था।"
+   * Sasur: "हाँ बात तो सही है आपकी। आप भी डाउनलोड करो ओल्का ऐप।"
+   * Jijaji: "हाँ, ओल्का ऐप डाउनलोड करो और क्रेडिट स्कोर बढ़ा लो।"
+* [SFX]: Energetic finishing musical note.
+* [Text on Screen]: "जीजाजी फिर से आए है"

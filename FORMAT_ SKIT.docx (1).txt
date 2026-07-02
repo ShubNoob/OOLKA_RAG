@@ -1,0 +1,40 @@
+﻿FORMAT: SKIT
+HOOK
+* [Visuals]: The video opens with a split-screen or quick cut edit. A bald man wearing a black and brown patterned shawl stands with his hands folded in a pleading gesture against a village/forest green screen background. The camera cuts to a man in an orange one-shoulder robe (looking like an ancient villager) responding to him.
+* [Dialogue]: * Bald Man (Shawl): "Thakur sahab humka loan chahiye." (Sir, I need a loan.)
+   * Man (Orange Robe): "Theek hai, par apni biwi bacchon ko girvi rakhna padega." (Okay, but you will have to mortgage your wife and kids.)
+* [SFX]: Comedic "boing" or dramatic thud sound effect when the outrageous condition is revealed.
+* [Text on Screen]: Top header reads "Evolution of Loans 🏦" in red and black text. A large bold text overlay in the center reads "1300".
+STORY
+* [Visuals]: Fast-paced, comedic jump cuts representing different eras of loan struggles.
+   * Year 1700: The bald man in the shawl pleads again. The man in the orange robe gestures authoritatively.
+   * Year 1900: A new character wearing a green sweater and a black 'NY' cap folds his hands. He is talking to a man in a dark grey Real Madrid sports jersey who points aggressively at the camera.
+   * Year 2000: The man in the green sweater looks frustrated with his hands on his hips. He talks to a man in a dark grey hoodie who gives him practical, albeit corrupt, advice.
+* [Dialogue]: * (1700) Bald Man: "Babuji humka loan chahiye tha."
+   * (1700) Orange Robe: "Gaon ke mukhiya ko bulao wo likh ke dega ke tu sahi aadmi hai tabhi loan milega."
+   * (1900) Green Sweater: "Ji mujhe loan chahiye."
+   * (1900) Sports Jersey: "Poore khandan ko yahan khada kar sabki guarantee sign hogi tabhi loan milega."
+   * (2000) Green Sweater: "Yaar mujhe loan nahi mil raha."
+   * (2000) Grey Hoodie: "Abe toh kisi agent ko 10-15 hazar rupaye de de wo bank se jugad karke loan dila dega."
+   * (2000) Green Sweater: "Haan aisa hi karna padega."
+* [SFX]: Quick "whoosh" sound effects between the era transitions. Subtle background music sets a comedic, slightly chaotic tone.
+* [Text on Screen]: Top header "Evolution of Loans 🏦" remains. Center text changes dynamically with the eras: "1700", "1900", "2000".
+BRIDGE
+* [Visuals]: The setting changes to a modern indoor living room. The man in the green sweater looks stressed and addresses the camera/the other character. The man in the grey hoodie responds with a smile, crossing his arms confidently. A large app icon pops up on the screen.
+* [Dialogue]: * Green Sweater: "Yaar ghar banana hai mujhe loan chahiye tha."
+   * Grey Hoodie: "Bhai tension mat le, Oolka AI app download kar."
+   * Green Sweater: "Oolka AI yeh kya hai?"
+* [SFX]: A digital "pop" sound effect when the app icon appears on screen.
+* [Text on Screen]: The center text updates to "2026". The blue "Oolka" app logo appears as a graphical overlay.
+PRODUCT
+* [Visuals]: The grey hoodie guy begins explaining the app's features. The visual cuts to high-quality smartphone screen recordings demonstrating the app in action. We see a credit score dashboard (showing a score of 801), an AI chatbot interface where the AI (named Dhruva) replies in Hindi/Hinglish, and finally, an automated email draft addressed to Kotak Mahindra Bank requesting a loan interest rate reduction.
+* [Dialogue]: * Grey Hoodie: "Oolka India ka pehla AI hai jo tera CIBIL score dikhata hai. Aur tujhe batayega ke tera loan kyun reject hua. Aur Oolka tere loan ki saari galtiyon ko analyze karke CIBIL score improve karta hai. Aur bank se tere behalf pe mail pe baat bhi karta hai."
+* [SFX]: Modern, upbeat tech-explainer background music. Soft UI clicking and typing sound effects sync with the screen recording actions.
+* [Text on Screen]: The "2026" text remains on the shots of the actor. The screen recordings clearly display UI text like "AI Powered Credit Score Tools", "Earn upto 5,000", user chat prompts ("Mera budget banane mein help kijiye"), and an email draft with the subject "Request for Loan Interest Rate Reduction".
+CTA (Call to Action)
+* [Visuals]: Cuts back to the living room. The guy in the grey hoodie smiles greedily, making a hand gesture asking for money. The guy in the green sweater instantly drops his amazed expression, looks annoyed, and aggressively slaps/pushes the grey hoodie guy out of the frame. The video abruptly ends.
+* [Dialogue]: * Grey Hoodie: "Arey waah!"
+   * Grey Hoodie: "Toh bhai loan ka thoda paisa mujhe bhi mil jata..."
+   * Green Sweater: "Hatt!" (Followed by a physical strike)
+* [SFX]: A loud, exaggerated cartoon "smack" or physical hit sound effect perfectly timed with the slap. Video cuts to silence.
+* [Text on Screen]: No new text. Watermark tags (@ibanty749) remain visible.

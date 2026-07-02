@@ -1,0 +1,20 @@
+﻿1. Direct to Camera (DTC)
+This format relies on a single presenter speaking intimately and directly into the camera lens to build immediate trust and authority with the viewer.
+* Visual Style: Typically shot from a medium or close-up angle. The background can be a clean studio setup (like the Tamil speaker video) or a bustling street environment (like the news anchor or the "Sochne Wali Baat Hain" street interview).
+* Narrative Flow: The presenter identifies a painful, relatable problem immediately (e.g., "Are your loans getting rejected?"). They use highly expressive facial expressions and hand gestures to maintain high energy.
+* Integration: B-roll footage, relatable memes, or quick smartphone screen recordings are briefly flashed over the speaker to visually support their claims without breaking the one-on-one conversational tone.
+2. AI / CGI Narrative
+A highly visual, fantastical format that utilizes AI-generated imagery or 3D animation to personify abstract financial concepts, turning them into tangible heroes and villains.
+* Visual Style: Cinematic, dramatic, and heavily stylized. It features anthropomorphic characters in intense environments (e.g., a demonic train engine on the tracks, a mummy ghost rising from papers, or an evil money bag in a bank vault).
+* Narrative Flow: The "problem" (debt, bad credit, high interest) is personified as a menacing villain threatening the viewer. The "solution" (the app) is introduced as a literal superhero (e.g., the heroic owl) that swoops in to destroy the villain.
+* Integration: Relies heavily on intense voice acting, sound design (explosions, evil laughs, heroic music), and gamifies the user's financial anxiety to make the solution feel epic and powerful.
+3. Skit (Situational Comedy / Drama)
+A narrative-driven format featuring multiple human actors roleplaying relatable, real-life scenarios to hook the audience through entertainment and emotion.
+* Visual Style: Shot like a short film or TV show, utilizing multiple camera angles, scene cuts, and distinct locations (e.g., a car showroom, a flooded farm, a family living room).
+* Narrative Flow: Built entirely around a core conflict between characters. Examples include a husband and wife arguing over not being able to afford a car, a farmer family devastated by ruined crops, or a laborer confronting a woman in a Thar. The tension builds until one character reveals the "secret" solution.
+* Integration: The product is seamlessly woven into the climax of the story as the ultimate problem-solver, shifting the mood from dramatic or comedic tension to relief and celebration.
+4. Mobile POV / Notebook Explainer / Board Explainer
+An educational, "show-and-tell" format shot from a first-person perspective, designed to break down complex math or concepts into simple, visual steps.
+* Visual Style: The camera acts as the viewer's eyes, focusing closely on hands interacting with an object. This includes writing equations on a white dry-erase board, scribbling EMI math on a notepad, or scrolling through a mobile app interface.
+* Narrative Flow: Highly logical and step-by-step. The voiceover calmly explains a specific financial loophole or strategy (e.g., "How I reduced my EMI from 10,000 to 7,500" or "Private vs. Government bank interest rates") while the hand visually proves the math on screen.
+* Integration: Positions the creator as an insider sharing a valuable secret. The transition to the product is natural, presented as the exact tool the creator used to execute the math or strategy they just illustrated.

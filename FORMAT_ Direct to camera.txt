@@ -1,0 +1,28 @@
+﻿FORMAT: Direct to camera
+
+
+HOOK
+* [Visuals]: The video opens with a professional female news anchor sitting at a studio desk, dressed in an olive-green blazer and matching top. The background is a high-tech blue newsroom backdrop. The corporate "Oolka" logo remains fixed in the top-left corner throughout her presentation.
+* [Dialogue]: "अगर तुम भी एक लोन चुकाने के लिए दूसरा लेते हो, दूसरे के लिए तीसरा और फिर जब चौथा लेने जाते हो तो रिजेक्ट हो जाता है तो रुक जाओ।"
+* [SFX]: Subtle, professional news-style electronic background music begins.
+* [Text on Screen]: "Agar tum bhi ek ke liye doosra doosre ke liye teesra Aur phir jab chautha lene jaate ho to reject ho jaata hai to ruk jao."
+STORY
+* [Visuals]: The camera stays on a medium shot of the news anchor as she delivers her lines with expressive hand gestures and an empathetic yet serious facial expression, emphasizing the chaotic cycle of debt management.
+* [Dialogue]: "तीन लोन चल रहे हैं, एक EMI ओवरड्यू है और तुम्हें पता भी नहीं किसका कितना बाकी है, ये सब नहीं करना है।"
+* [SFX]: Music continues at a low volume.
+* [Text on Screen]: "Teen loan chal rahe hain ek EMI overdue hai aur tumhe pata bhi nahi kiska kitna baaki hai ye sab nahi karna hai."
+BRIDGE
+* [Visuals]: The anchor leans forward slightly, offering a direct recommendation and transition into the solution.
+* [Dialogue]: "ओल्का डाउनलोड करो।"
+* [SFX]: A slight digital transitional whoosh sound layers into the background track.
+* [Text on Screen]: "Oolka download karo."
+PRODUCT
+* [Visuals]: The scene transitions between close-ups of the anchor and a mobile phone screen recording showcasing the Oolka app interface. The app features look at an automated chat assistant named "Dhruva," checking live credit reports (such as Experian showing a score of 739), tracking credit card usage metrics, and automatically drafting a customer dispute email directly to "AU Small Finance Bank."
+* [Dialogue]: "सारे लोन, ओवरड्यू EMI, क्रेडिट कार्ड सब एक जगह। किसका कितना बाकी है, कब ड्यू डेट है, 2 मिनट में क्लियर। और तुम्हें कुछ नहीं करना, ओल्का खुद बैंक से बात करेगा, इंटरेस्ट नेगोशिएट करेगा, सेटलमेंट करवा देगा, डिस्प्यूट फाइल कर देगा। लोन ट्रैकिंग, सिबिल रिपोर्ट स्कैन, बैंक से नेगोशिएशन, 24/7 क्रेडिट एक्सपर्ट एक ऐप में। 2 महीने में ओवरड्यू क्लोज, इंटरेस्ट कम..."
+* [SFX]: Subtle app interaction sounds and a steady, rhythmic background track highlighting the features.
+* [Text on Screen]: "saare loan", "overdue EMI", "Credit card sab ek jagah", "2 minute mein clear", "Oolka khud bank se interest negotiate karega", "loan tracking", "CIBIL report", "bank se Negotiation", "24/7 credit expert", "ek app mein", "do mahine mein overdue close interest kam".
+CTA (Call to Action)
+* [Visuals]: A full-screen graphic featuring an elegant blue backdrop appears. It shows an iPhone mockup running the Oolka app running a credit score analysis gauge. Trusted security badges from the Reserve Bank of India (RBI) and National Payments Corporation of India (NPCI) are displayed at the top next to the text "100% safe and secure." A prominent golden-yellow "Download now!" button sits above a official Google Play badge.
+* [Dialogue]: "...स्कोर 530 से 670। चौथा लोन लेने की जरूरत ही नहीं पड़ेगी।"
+* [SFX]: Upbeat, concluding corporate ambient music.
+* [Text on Screen]: "100% safe and secure", NPCI & RBI emblems, "Oolka", "Download now!", "GET IT ON Google Play".

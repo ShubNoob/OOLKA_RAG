@@ -1,0 +1,41 @@
+﻿FORMAT: SKIT
+HOOK
+* [Visuals]: The video opens with a young man lying casually on the ground in a dirt alley, leaning on his arm and smiling up playfully. The camera cuts to a woman wearing sunglasses, sitting on a motorcycle, smiling and leaning her chin on her hand.
+* [Dialogue]:
+   * Man: "क्या नाम?"
+   * Woman: "शिवांगी।"
+   * Man: "कहाँ जा रही हो?"
+   * Woman: "लोन कराने।"
+   * Man: "क्या लोगी लोन का?"
+   * Woman: "कार लूंगी।"
+* [SFX]: Playful, repetitive electronic background music starts playing.
+STORY
+* [Visuals]: The camera cuts to a wide shot, revealing a comical scenario: the front tire of the woman's motorcycle is resting directly on the man's leg as he lies trapped on the ground. She bounces slightly on the motorcycle seat. The man chuckles, but looks puzzled as he looks at her and then glances toward the side.
+* [Dialogue]:
+   * Man: "ओ... मतलब आप कार भी चला लेती हो?"
+   * Woman: "हाँ।"
+   * Man: "पर दीदी बैंक तो उधर साइड है, इधर तो मैं टहलने आया था।"
+* [SFX]: A group laughing track plays over the music as the situation is revealed.
+BRIDGE
+* [Visuals]: The woman adjusts her position on the motorcycle and leans forward over the handles, pointing her finger down at the man while demanding assistance. She reaches down to hand her smartphone to him. The man takes it with a look of hesitation and confusion.
+* [Dialogue]:
+   * Woman: "कोई बात नहीं भैया, आप यहीं से लोन कर दो मेरा। ये लो फ़ोन।"
+* [SFX]: Music continues smoothly in the background.
+PRODUCT
+* [Visuals]: Close-up of the man looking down at the screen of the smartphone, his expression turning critical. The camera cuts back to the woman listening intently. The man speaks directly into the phone's voice assistant feature. The screen transitions to a recording of the mobile application layout, showcasing the "Oolka" logo on a blue screen. It navigates to a credit score summary meter that rises from 450 to an "Excellent" 801 rating. An AI chat interface named "Dhruva" appears, showing automated typing and an email layout being compiled to address overdue loan disputes. The man looks up from the screen toward the sky in relief, explaining the results.
+* [Dialogue]:
+   * Man: "अरे दीदी, आपका क्रेडिट स्कोर तो आपके सिविक सेंस से भी लो है।"
+   * Woman: "आर यू... भैया ये बढ़ता कैसे है?"
+   * Man: "चलो 'उल्का' (Oolka) से पूछते हैं। हे उल्का, शिवांगी का क्रेडिट स्कोर क्यों लो है?"
+   * AI Voice: "मैंने आपकी क्रेडिट प्रोफाइल देखी, आपका स्कोर 550 है। रिपोर्ट में पुराना लोन जो आपने पे कर दिया था, वो अभी भी एक्टिव दिखा रहा है। मैं ऑटोमेटिक मेल करके इसे क्लोज करवाता हूँ। इससे आपका क्रेडिट स्कोर 800+ हो सकता है और कम इंटरेस्ट पे लोन मिलने में आसानी होगी।"
+   * Man: "अरे दीदी! ये उल्का से बढ़ता है।"
+* [SFX]: Interface chimes, typing sounds, and an encouraging electronic chime when the score rises to 801.
+CTA (Call to Action)
+* [Visuals]: The man hands the phone back to the woman, pointing behind him and gesturing for her to back up. She smiles, says sorry, and hands back the device. The man tells her to go home as an "Oolka 24x7 Credit Score Expert" logo graphic appears on screen. The man tries to crawl away in comical discomfort while pointing directly at the camera, advising the audience.
+* [Dialogue]:
+   * Man: "ये लो दीदी, अब आप गाड़ी थोड़ा पीछे कर लो मेरे दर्द होने लगा है।"
+   * Woman: "सॉरी भैया, सॉरी।"
+   * Man: "जाओ, अब आप घर जाओ, और घर जाकर उल्का ऐप ज़रूर डाउनलोड कर लेना। और आप भी कर लेना।"
+* [SFX]: A high-pitched cartoon fart sound effect plays followed by a mischievous laugh track as the man struggles to get up and walk away.
+* [Text on Screen]: "Oolka: 24x7 Credit Score Expert" digital brand graphic.
+*

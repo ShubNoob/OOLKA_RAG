@@ -1,0 +1,28 @@
+﻿FORMAT: AI
+
+
+HOOK
+* [Visuals]: A terrifying, mummy-like ghost with glowing red eyes is formed from torn financial documents, rising from a smartphone screen. The word "LOAN" is wrapped around it. The Oolka logo is in the top right corner.
+* [Dialogue]: "मैं घोस्ट लोन हूं रे! वो पुराना लोन जिसे तू कब का चुका चुका है, पर मैं तेरी रिपोर्ट में अभी भी जिंदा हूं।"
+* [SFX]: Ominous, cinematic background music with a deep, echoing voice for the ghost.
+* [Text on Screen]: "main ghost loan hoon re. vo purana loan"
+STORY
+* [Visuals]: The camera continues to show the terrifying ghost made of loan documents. The ghost reaches out menacingly.
+* [Dialogue]: "हर नया लोन, हर क्रेडिट कार्ड मैं ही रिजेक्ट करवाता हूं। तू बस बैंकों के चक्कर काटेगा और तेरे सपने एक-एक करके टूटेंगे। पता भी नहीं चलेगा तुझे... हा हा हा!"
+* [SFX]: The ominous music continues, building tension, followed by an evil, echoing laugh.
+* [Text on Screen]: "teri report mein abhi bhi zinda hoon. har naya loan, har credit karvata hoon. tu bas bankon ke chakkar katega aur tere sapne ek-ek karke tutenge. pata bhi nahi chalega tujhe. ha ha ha"
+BRIDGE
+* [Visuals]: A large, friendly-looking cartoon owl wearing glasses suddenly swoops down from the night sky. It lands directly on top of the ghost, crushing it. The owl looks determined and says "bas bahut hua."
+* [Dialogue]: "बस बहुत हुआ।"
+* [SFX]: The evil laugh is interrupted by a heroic "swoosh" sound as the owl descends. The music changes to a more positive, uplifting tone.
+* [Text on Screen]: "ha. bas bahut hua."
+PRODUCT
+* [Visuals]: The scene transitions to a mobile phone screen displaying the Oolka app. It shows the "Issues you should fix now" section, specifically highlighting a "Credit card utilisation zyada hai" issue. The screen then cuts to a chat interface with an AI assistant named "Dhruva," showing an automated email being drafted and sent to the bank to resolve the dispute. The owl is shown perched on the edge of the phone screen, nodding approvingly.
+* [Dialogue]: "उल्का का AI पूरी रिपोर्ट स्कैन करके ऐसी हर छिपी हुई गलती पकड़ लेता है। आपके सारे लोन, कार्ड और EMI एक ही स्क्रीन पर दिखाई देते हैं। उल्का खुद बैंक को ईमेल करके डिस्प्यूट फाइल करता है और उसका फॉलोअप भी करता है। सिर्फ एक ईमेल से इस पूरे झंझट से छुटकारा है।"
+* [SFX]: Upbeat, informative background music.
+* [Text on Screen]: "Oolka ka AI puri report scan karke aisi har chipi hui galti pakad leta hai. aapke sare loan, card aur EMI ek hi screen par dhikhayi dete hain. Oolka khud bank ko email karke dispute file karta hai aur uska is pure jhanjhat se chhutkara hai. aap"
+CTA (Call to Action)
+* [Visuals]: The owl character is back on screen, standing confidently on the phone. It points to the viewer with its wing. The screen cuts to the final Oolka branding screen with the text "24x7 Credit Score Expert" and a white "Oolka" button.
+* [Dialogue]: "आप बस उल्का ऐप से अपनी रिपोर्ट ठीक करवाइए। अभी डाउनलोड कीजिए। मैं रात भर जागता हूं, ताकि कोई आपको उल्लू ना बना सके।"
+* [SFX]: Triumphant, resolving background music.
+* [Text on Screen]: "app se apni report theek karvaiye. abhi download kijiye. main raat bhar jagta hoon, taki koi aapko ullu na bana sake."

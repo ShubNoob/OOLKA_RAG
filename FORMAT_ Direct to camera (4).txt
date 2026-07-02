@@ -1,0 +1,28 @@
+﻿FORMAT: Direct to camera
+
+
+HOOK
+* [Visuals]: A man with glasses, a beard, and a white patterned shirt is shown in the foreground with a green screen effect. Behind him is an image of another man, Sonu, wearing a blue shirt and a scarf, standing in what appears to be a rural or semi-urban street setting in India. A text box with "30,000" pops up.
+* [Dialogue]: "भिलाई के रहने वाले सोनू ने अपनी 30 हज़ार की..."
+* [SFX]: None.
+* [Text on Screen]: "30,000"
+STORY
+* [Visuals]: The speaker continues to explain the story. The background image changes to show hands counting Indian currency. Then, it changes to a graphic of a credit score meter pointing to the red "POOR" zone, with the number "550" appearing. The background then shifts back to the image of Sonu, and a red arrow pointing upwards next to a percent sign appears. The speaker gestures to emphasize the point.
+* [Dialogue]: "...सैलरी में से 25 हज़ार रुपए का लोन लिया। उसका क्रेडिट स्कोर 550 था। इसी वजह से उसका इंटरेस्ट रेट बहुत ज़्यादा हो गया। अब उस समय तो उसे पता ही नहीं था कि वो इंटरेस्ट रेट के जाल में फँस चुका है।"
+* [SFX]: None.
+* [Text on Screen]: "25,000", "550"
+BRIDGE
+* [Visuals]: The speaker continues, looking concerned and gesturing with his hands. The background remains the image of Sonu.
+* [Dialogue]: "तीन महीने बाद सोनू को ये बात समझ में आई, तब उसने ओल्का (Oolka) ऐप डाउनलोड किया और उसके एआई से ये सारी बातें बताई।"
+* [SFX]: None.
+* [Text on Screen]: None.
+PRODUCT
+* [Visuals]: The background changes to a blue screen with the Oolka logo and "24x7 CIBIL expert". The screen then transitions to a mobile phone interface showing the Oolka app. It shows the "Chat with AI Expert" feature, named "Dhruva," then cuts to a credit score of "813" (Excellent). The speaker continues to narrate the app's features and the positive outcome for Sonu.
+* [Dialogue]: "फिर एआई ने बताया कि पहले तुम अपना क्रेडिट स्कोर सुधारो, और फिर उसने एक प्लान भी बताया कि कैसे तुम अपना क्रेडिट स्कोर 800 के भी ऊपर ले जा सकते हो। 3 महीने बाद जब उसका क्रेडिट स्कोर सही हो गया, तो इसी ओल्का ऐप के एआई ने इंटरेस्ट रेट की बात बैंक से करी, और एक हफ्ते में उसका इंटरेस्ट रेट गिरकर 10% पर आ गया और उसकी ईएमआई 5000 तक कम हुई।"
+* [SFX]: None.
+* [Text on Screen]: "Oolka 24x7 CIBIL expert", "813 EXCELLENT"
+CTA (Call to Action)
+* [Visuals]: The background changes to an image explaining "EMI: Equated Monthly Installment". The speaker points towards the camera. The video concludes with a solid blue screen featuring the Oolka logo, "24x7 Credit Score Expert.", a "GET IT ON Google Play" button, and a phone showing a score of 760 with a "4.8" star rating graphic.
+* [Dialogue]: "अगर आपको भी अपनी ईएमआई कम करवानी है तो एक बार क्रेडिट स्कोर ज़रूर चेक करें और अभी ओल्का ऐप डाउनलोड करें।"
+* [SFX]: None.
+* [Text on Screen]: "Oolka 24x7 Credit Score Expert.", "GET IT ON Google Play", "4.8⭐"

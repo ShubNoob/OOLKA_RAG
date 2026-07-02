@@ -1,0 +1,28 @@
+﻿FORMAT: AI
+
+
+HOOK
+* [Visuals]: A man stands on a bustling Indian street at night. His head is replaced by a giant, realistic credit score meter displaying a needle stuck in the red zone at "620" with the text "STUCK". He gestures toward his meter-head.
+* [Dialogue]: "सब कुछ टाइम पर भरा, एक EMI भी लेट नहीं हुई, फिर भी स्कोर बस 620 पर अटका हुआ था।"
+* [SFX]: Ambient street traffic noise mixed with a low, tense ticking background hum.
+* [Text on Screen]: "sab kuch time par bhara. ek EMI bhi late nahin hui. phir"
+STORY
+* [Visuals]: The man looks downwards, his body language reflecting helplessness as the background lights blur past.
+* [Dialogue]: "महीनों तक दुनिया के लिए मैं बस 620 था, एक लो क्रेडिट स्कोर।"
+* [SFX]: Tense background music continues.
+* [Text on Screen]: "par atka hua tha. mahinon tak duniya ke liye main bas 620 tha"
+BRIDGE
+* [Visuals]: The scene transitions to a mobile screen layout opening the Oolka app. It runs a deep credit profile scan through "Report Summary," analyzing payment history and credit card usage metrics.
+* [Dialogue]: "तब ओल्का AI ने मेरी रिपोर्ट स्कैन की।"
+* [SFX]: Digital data scanning and interface sound effect.
+* [Text on Screen]: "ek low credit tab Oolka AI ne meri report"
+PRODUCT
+* [Visuals]: Inside the app, the automated AI assistant "Dhruva" identifies an account error and drafts an objection. Cut back to the street where the needle on the man's meter-head rapidly spins into the green zone. The meter cracks open and explodes into celebratory confetti, revealing the smiling face of a middle-aged man.
+* [Dialogue]: "उसने एक छिपी हुई गलती ढूंढ निकाली और खुद ऑब्जेक्शन भी फाइल कर दिया। पहली बार लगा कि मैं आगे बढ़ रहा हूँ। सिर्फ मेरा नंबर नहीं..."
+* [SFX]: Success chime followed by a swift wind whoosh and a small celebratory pop as confetti flies out.
+* [Text on Screen]: "scan ki. usne ek chhipi hui galti dhoondh nikali aur khud objection bhi file kar diya. pahli bar laga ki main aage badh raha hoon. sirf"
+CTA (Call to Action)
+* [Visuals]: The man smiles warmly, pointing directly at the viewer as he speaks. The video cuts to a final royal blue branding screen featuring the central white Oolka logo asset.
+* [Dialogue]: "...स्कोर आगे नहीं बढ़ रहा? उल्का से अपनी रिपोर्ट की गलती ठीक करो।"
+* [SFX]: Clean, positive brand audio logo signature.
+* [Text on Screen]: "mera number nahin, score aage nahin badh raha? Oolka se apni report ki galti theek", "Oolka 24x7 Credit Score Expert".

@@ -1,0 +1,28 @@
+﻿FORMAT: AI
+
+
+HOOK
+* [Visuals]: The scene opens on a dark, gritty prison cell with the words "THE LOAN APP JAIL" glowing in neon red above. Below it, it reads "INDIAN V/S CHINESE LOAN APPS". A man in a grey jumpsuit is locked inside the cell, gripping the bars and looking distressed. A neon green beam of light scans over him. A digital plaque on the bars reads: "CRIME: Financial Cyber-Terrorism (Operation Silver Dragon) SENTENCE: 18 Months LOCATION: Block C" and "PRISONER ID RAHUL SHARMA". The camera slowly zooms in.
+* [Dialogue]: "सिर्फ पांच हजार मांग रहे हैं। बोले नहीं दिया तो घर में सबको भेज देंगे। पहला दिन है।"
+* [SFX]: Ominous, tense, cinematic background music starts playing. There's a slight crackling sound from the neon lights.
+* [Text on Screen]: "sirf paanch hazar maang rahe hain. bole nahi diya to ghar mein sabko bhej denge. pehla din"
+STORY
+* [Visuals]: The camera cuts to a powerful, anthropomorphic owl character wearing a sleek black trench coat and a black t-shirt with the "Oolka" logo. The owl has sharp yellow eyes, blue feathers, and a small Indian flag patch on his coat arm. The scene then cuts to a menacing, giant robotic figure with red devil horns and a fiery "S" logo labeled "LOAN-APP". This robot is surrounded by rows of human clones trapped in glass pods with glowing rupee symbols.
+* [Dialogue]: "लोकेशन: चीन। मिशन: सिर्फ एक, एक और हिंदुस्तानी को इनके जाल से बचाना। 'पैसा दे दो, वरना तुम्हारा फोटो सीधा तुम्हारी मां के पास जाएगा। पूरा समाज देखेगा।'"
+* [SFX]: The background music swells with a dramatic, heroic tone when the owl appears. The robot's voice is deep, distorted, and threatening.
+* [Text on Screen]: "location china mission sirf ek ek aur hindustani ko inke jaal se bachana. paisa de do varna tumhara photo seedha tumhari maa ke paas jaayega. poora samaj dekhega."
+BRIDGE
+* [Visuals]: The scene cuts back to the owl hero, standing amidst a destroyed, burning laboratory setting. He looks commanding and powerful, gesturing as he speaks.
+* [Dialogue]: "आप शांत रहिए, इनका पूरा सिस्टम मैं अभी बंद करता हूं। दूसरे ऐप सिर्फ ज्ञान देते हैं। मैं एक्शन लेता हूं। ये देखिए..."
+* [SFX]: Heroic music continues. Sounds of destruction and crackling fire are present in the background.
+* [Text on Screen]: "aap shaant rahiye inka poora system main abhi band karta hoon. doosre app sirf gyaan dete hain. main action leta hoon. ye dekhiye"
+PRODUCT
+* [Visuals]: The video transitions to a full-screen demonstration of the Oolka mobile app. It navigates from the "Issues you should fix now" screen, pointing to a "Loan marked overdue" issue. It then shows the AI chat assistant, "Dhruva," automatically drafting and sending a dispute email to "pno@axisbank.com" regarding a negative balance on a credit card account. The screen shows the automated typing and the process of sending the email.
+* [Dialogue]: "...आपके नाम पर चार फर्जी लोन चल रहे हैं, जो आपने कभी लिए ही नहीं। मैं इन्हें अभी बैंक और क्रेडिट ब्यूरो दोनों को भेज रहा हूं। ओल्का का AI खुद ईमेल लिखता है और लोन डिस्प्यूट प्रोसेस शुरू करवाता है।"
+* [SFX]: Fast-paced, high-tech digital typing and interface notification sound effects.
+* [Text on Screen]: "aapke naam par chaar farzi loan chal rahe hain jo aapne kabhi liye hi nahi. main inhen abhi bank aur credit bureau dono ko bhej Oolka ka AI khud email likhta hai aur loan dispute process shuru karvata hai."
+CTA (Call to Action)
+* [Visuals]: The video cuts back to the heroic owl character walking away from the burning explosion of the destroyed loan app system. The screen then cuts to a final royal blue screen displaying the central white Oolka logo asset and the text "24x7 Credit Score Expert" with a white "Oolka" button below it.
+* [Dialogue]: "ओल्का है, तो कोई आपको उल्लू न बना सके। पहला स्कैन बिल्कुल फ्री है। अभी ओल्का डाउनलोड करें।"
+* [SFX]: Triumphant, resolving background music.
+* [Text on Screen]: "Oolka hai to koi aapko ullu na bana sake. pahla scan bilkul free hai. abhi Oolka download kar", "Oolka", "24x7 Credit Score Expert".

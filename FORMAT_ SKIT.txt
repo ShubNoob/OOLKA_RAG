@@ -1,0 +1,38 @@
+﻿FORMAT: SKIT
+HOOK
+* [Visuals]: The video starts inside a motorcycle showroom. A man wearing a red turban, a checkered shirt, and a brown vest walks side-by-side with another man in a floral shirt with sunglasses perched on his head. They look around excitedly.
+* [Dialogue]:
+   * Man in Floral Shirt: "यह गाड़ी दे दो ससुर जी, अपने बजट में भी है और पेट्रोल भी कम खाएगी।"
+* [SFX]: Upbeat, celebratory Punjabi music starts playing. A bike horn sounds comically as they look around.
+* [Text on Screen]: "साली की शादी में जीजा" (Brother-in-law at sister-in-law's wedding) appears as a fixed text overlay at the top.
+STORY
+* [Visuals]: The man in the red turban taps a black motorcycle proudly, expressing a condescending opinion. The camera cuts to the man in the floral shirt, whose expression shifts from excitement to frustration. He mock-cries and points dynamically to highlight his disappointment, while the man in the turban shrugs dismissively. Suddenly, the man in the floral shirt grabs the other man's throat in a comedic chokehold as a third person attempts to intervene.
+* [Dialogue]:
+   * Man in Turban: "अरे दामाद जी, बड़ी गाड़ी देने की बात है और यह छोटी गाड़ी देंगे तो थोड़ी बेइज्जती होगी अपनी।"
+   * Man in Floral Shirt: "मेरी शादी में तुमने साइकिल भी नहीं दी, तब तुम्हारी बेइज्जती नहीं हुई? और छोटी गाड़ी देने में शर्म आ रही है?! अरे उस टाइम नहीं थी हमारी स्थिति, अब जो लड़की के भाग्य का है उसे दे रहे हैं।"
+   * Man in Turban: "यह सब फालतू की बातें हैं। अब जब शोरूम आ ही गए हैं, तो दो गाड़ी जाएगी नहीं तो मैं यहीं मर जाऊंगा!"
+   * Man in Turban: "अरे पैसे तो एक गाड़ी के लाया हूँ।"
+   * Man in Floral Shirt: "तो फाइनेंस करा दो मेरे नाम पे!"
+* [SFX]: Playful, slide whistle sounds and comedic cartoon boing noises during the arguments. A group laughing track layers over the background music as the conflict peak.
+BRIDGE
+* [Visuals]: The scene shifts to the showroom counter. A finance executive with glasses sits behind a desk full of paperwork, checking a smartphone. He delivers disappointing news. The man in the turban and the man in the floral shirt look shocked and disappointed, but then change their mood completely, celebrating in a comical dance sequence.
+* [Dialogue]:
+   * Executive: "आपका सिबिल स्कोर लो है और कुछ लोन भी एक्टिव है, तो फाइनेंस नहीं हो पाएगी।"
+   * Man in Turban & Floral Shirt: "अरे वाह! चलो नहीं हो रही फाइनेंस।"
+* [SFX]: A high-pitched comical record-scratch noise plays as the finance executive declines the loan. Then, an energetic, celebratory cheer effect sounds as the duo starts dancing.
+PRODUCT
+* [Visuals]: The man in the floral shirt stops dancing and sits down at the counter, pulling out his phone confidently. The "Oolka" logo pops up on a bright blue screen graphic. The video shows screen recordings of the app interface, showcasing a credit score rating transforming up to 801. It introduces an AI-driven chat assistant named "Dhruva" automatedly drafting an interest rate reduction message to SBI Bank. The camera cuts back and forth between the man presenting the app and the other two listening with increasing surprise.
+* [Dialogue]:
+   * Man in Floral Shirt: "अरे इसका भी इलाज है मेरे पास। उल्का ऐप डाउनलोड करो।"
+   * Man in Turban: "उल्का?"
+   * Man in Floral Shirt: "हाँ! उल्का का AI आपकी क्रेडिट रिपोर्ट को एनालाइज करके बताता है कि आपका सिबिल स्कोर क्यों कम है। चाहे बंद लोन एक्टिव दिख रहा हो या EMI मिस हुई हो, उल्का का AI आपके बिहाफ के हिसाब से बैंक के साथ नेगोशिएट भी करता है। यह आपका क्रेडिट स्कोर 800+ करने का सबसे सिंपल तरीका है।"
+* [SFX]: Analytical digital typing and interface chime sound effects play as the app is shown.
+* [Text on Screen]: "Oolka" branding, mobile app panels showing "Dhruva", "AI Powered Credit Score Tools", and automated bank negotiation layout.
+CTA (Call to Action)
+* [Visuals]: The man in the floral shirt points directly into the camera lens with a wide smile, encouraging the viewers. The man in the turban gives an aggressive, wide-eyed look directly to the camera, confirming his intent to proceed.
+* [Dialogue]:
+   * Man in Floral Shirt: "आप भी उल्का ऐप डाउनलोड करें।"
+   * Man in Turban: "मतलब तू गाड़ी लेके ही रहेगा!"
+* [SFX]: The background music reaches an upbeat crescendo, ending on a fast vine boom sound effect as the man in the turban reacts to the camera.
+* [Text on Screen]: Fixed "Oolka" brand logo banner.
+*

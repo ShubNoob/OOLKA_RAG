@@ -1,0 +1,48 @@
+﻿FORMAT: SKIT
+HOOK
+* [Visuals]: A close-up shot shows a woman wearing a light pink saree serving food (rice, roti, and fried green chilies) on a steel plate. The camera cuts to a man wearing a brown and white striped t-shirt looking disappointed.
+* [Dialogue]:
+   * Woman: "यह लो खाना खा लो।"
+   * Man: "सब्जी लाना।"
+   * Woman: "सब्जी नहीं है।"
+* [SFX]: Mildly dramatic background music begins playing to convey frustration.
+STORY
+* [Visuals]: The man turns around to walk out of the room, loudly calling his mother. An elderly lady in a white and red patterned saree steps out from behind a curtain. The man looks annoyed. The camera then cuts back to the wife in the kitchen, who looks resentful with her arms crossed, followed by a close-up of the mother expressing frustration.
+* [Dialogue]:
+   * Man: "मम्मी, चलो सब्जी लेने चलते हैं बाजार।"
+   * Mother: "मैं नहीं जाऊंगी, इसे ले जा।"
+   * Man: "क्या प्रॉब्लम क्या है आप लोग को?"
+   * Mother: "इतनी गर्मी में कौन जाएगा, हम सूखी खा लेंगे।"
+   * Man: "मतलब?"
+   * Woman: "मतलब सारे रिश्तेदारों ने कार ले ली है, सिर्फ हम ही लटके हुए हैं।"
+   * Mother: "और सब दिखा-दिखा के बाजार जाते हैं, घूमने जाते हैं।"
+   * Man: "अच्छा!"
+* [SFX]: Dramatic sound effect accents the tension as the family expresses dissatisfaction about not owning a car.
+BRIDGE
+* [Visuals]: A loud whoosh sound accompanies a quick scene transition. The man turns around and stormily leaves the house. A few moments later, he returns stylishly dressed in a white pattern shirt and a dark navy blue blazer while slipping on sunglasses. The camera cuts to the wife looking skeptical with her arms crossed.
+* [Dialogue]:
+   * Woman: "कहाँ जा रहे हो इतना बन-ठन के?"
+   * Man: "(Removes sunglasses) शोरूम जा रहा हूँ, नई कार लेने।"
+   * Mother: "सेकंड हैंड ले लेना ना।"
+   * Man: "अब तो इस घर में नई कार आएगी, चाहे मुझे फाइनेंस क्यों ना कराना पड़ जाए।"
+   * Woman: "फाइनेंस कौन देगा आपको लोन?"
+   * Man: "सब देंगे क्योंकि मेरा क्रेडिट स्कोर सही हो गया और लोन भी अप्रूव हो गया है।"
+   * Mother: "अच्छा, वो कैसे?"
+* [SFX]: Dramatic swoosh sound effect during the transition. Upbeat promotional background music starts building up.
+PRODUCT
+* [Visuals]: The man gestures towards the camera, and an graphic screen overlay displaying the "Oolka" mobile app appears on screen. The phone screen showcases the Oolka credit health tracking interface, an AI-powered assistant chat called "Dhruva", and automatic email generation features to banks. The screen visualizes the score rising from 450 up to 801. The camera captures close-up shots of the wife and mother listening intently as the app's features are demonstrated.
+* [Dialogue]:
+   * Man: "क्योंकि पहले मुझे ओल्का (Oolka) ऐप के बारे में नहीं पता था।"
+   * Woman: "ओल्का ऐप?"
+   * Man: "हाँ, ओल्का का AI आपका क्रेडिट प्रोफाइल एनालाइज करके बता देता है कि आपका सिबिल स्कोर क्यों डाउन है। चाहे बंद लोन एक्टिव दिख रहा हो या फिर EMI मिस हुई हो, ओल्का का AI आपके बिहाफ के हिसाब से बैंक के साथ नेगोशिएट भी करता है।"
+   * Woman: "तब तो मेरे भाई का भी क्रेडिट स्कोर सही हो जाएगा!"
+   * Man: "हाँ, उसे बोलो ओल्का ऐप डाउनलोड करे और अपना सिबिल स्कोर सही करे। वैसे भी मैं लेट हो रहा हूँ।"
+* [SFX]: Interface chimes, keyboard typing sound effects, and an empowering tone to the music as the score increases.
+* [Text on Screen]: "Oolka" brand logo displayed at the top right of the frame, showing mobile app UI with AI tools and email drafts.
+CTA (Call to Action)
+* [Visuals]: The man puts his sunglasses back on and turns towards the front door to leave. Suddenly, the wife and mother—now completely ecstatic and wearing fancy shawls/sarees—rush past him, pushing him out of the way to get to the car first. The man watches them in utter shock. The Oolka app logo along with an install button flashes prominently on the screen.
+* [Dialogue]:
+   * Mother & Wife: "चलो चलो... चलो!"
+* [SFX]: Playful vine boom/funny sound effect when the women push past him, ending on a high-pitched comedic laughter track.
+* [Text on Screen]: "Oolka" app icon and brand branding on screen.
+*

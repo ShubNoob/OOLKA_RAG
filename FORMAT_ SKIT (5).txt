@@ -1,0 +1,38 @@
+﻿FORMAT: SKIT
+HOOK
+* [Visuals]: The scene opens in an indoor setting with purple walls. A man in a striped polo shirt is sitting at a desk looking at a computer screen, while a woman in a green saree stands beside him holding a notebook. Suddenly, a smiling woman in a white saree enters through the door, holding a box of yellow laddus.
+* [Dialogue]:
+   * Woman in White: "लो भाई... ये लो लड्डू खाओ।"
+   * Man: "लड्डू? ये किस खुशी में?"
+   * Woman in White: "मैंने ना नई गाड़ी निकाली है।"
+* [SFX]: Upbeat, lighthearted instrumental background music begins.
+STORY
+* [Visuals]: The woman in the green saree gaps in shock, and the man stands up from his chair, pretending to steer a car while celebrating. He shakes the woman's hand to congratulate her. The woman in the green saree turns to her husband, looking annoyed, and dramatically slaps him on the arm. She complains aggressively while gesturing with her hands, while the husband looks down defensively with his arms crossed.
+* [Dialogue]:
+   * Woman in Green: "क्या?! गाड़ी?!"
+   * Man: "कांग्रेचुलेशन! कांग्रेचुलेशन!"
+   * Woman in Green: "नहीं मेरा मतलब है कि आपके पास इतने पैसे कहां से आ गए?"
+   * Woman in White: "मैंने ना लोन लिया है।"
+   * Woman in Green: "देखो! मैं कह रही थी ना आपसे कि लोन ले लो, कम से कम एक नई गाड़ी ले ले, घर का रेनोवेशन करवा लें! लेकिन नहीं... सुनते ही नहीं हैं!"
+   * Man: "अरे यार मेरा सिबिल काफी खराब है, मुझे कोई लोन नहीं दे रहा है।"
+* [SFX]: Comedic "slap" sound effect when the wife hits her husband, followed by a playful slide whistle effect.
+BRIDGE
+* [Visuals]: The woman in the white saree waves her hand dismissively, advising the couple. The husband looks up, wide-eyed and surprised.
+* [Dialogue]:
+   * Woman in White: "अरे तो आप 'उल्का ऐप' क्यों नहीं यूज़ करते हो?"
+   * Man: "ये क्या है?"
+* [SFX]: A digital chime sound plays to mark the transition.
+PRODUCT
+* [Visuals]: The video transitions to a screen recording of a mobile application. The "Oolka" logo is displayed on a blue background, labeled "24x7 Credit Score Expert". The screen shows navigating through a credit report summary, illustrating features such as a "Score Improvement Plan," "Credit Card Usage" analysis, and an AI chat assistant named "Dhruva". Hands are shown typing on a keyboard within the app to detect fake loans and negotiate with banks. It showcases automated emails being drafted and sent to banks, followed by a text chain showing an interest rate reduction confirmation from SBI Bank.
+* [Dialogue]:
+   * Voiceover / Woman in White: "इस ऐप की हेल्प से अपना क्रेडिट स्कोर चेक कर सकते हैं और उसको सही भी कर सकते हैं, वो भी बिल्कुल फ्री में। ये AI के द्वारा क्रेडिट अकाउंट एनालाइज करता है और बताता है कि सिबिल इतना लो क्यों है। कहीं आपके पैन कार्ड पर कोई फेक लोन तो नहीं चल रहा? और अगर कोई पुराना लोन क्लोज़ नहीं हुआ तो उसके लिए बैंक को खुद ईमेल करता है। कोई लोन बचा है तो उसे भी जीरो इंटरेस्ट पर सेटल करने का रास्ता निकालता है।"
+* [SFX]: Soft interface clicking sounds, typing sound effects, and an analytical tone to the background music.
+* [Text on Screen]: "Oolka: 24x7 Credit Score Expert", "Dhruva", "Drafting Email for you", "Interest Rate Reduction Request".
+CTA (Call to Action)
+* [Visuals]: The video cuts back to the trio inside the room. The man looks relieved and excited, holding up his phone to show the camera. An overlay of the Google Play Store page for the "Oolka" app appears on screen. The man waves goodbye to the camera while his wife playfully interrupts him, pointing at him strictly.
+* [Dialogue]:
+   * Man: "अरे वाह! तो दोस्तों, मैं तो जा रहा हूं प्ले स्टोर से उल्का ऐप डाउनलोड करके अपने सिबिल स्कोर को सही करने।"
+   * Woman in Green: "ऐप आप डाउनलोड करो, लेकिन गाड़ी के आगे का नाम माही ही रहेगा!"
+* [SFX]: Cheerful concluding music.
+* [Text on Screen]: Google Play Store interface displaying "Oolka: AI Credit Score..." with an "Install" button.
+*

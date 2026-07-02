@@ -1,0 +1,32 @@
+﻿FORMAT: SKIT
+HOOK
+* [Visuals]: Medium shot of a man with stylized grey hair wearing a light yellow shirt, speaking passionately into a reporter's black microphone. Another man in a patterned black and white shirt stands silently behind him.
+* [Dialogue]: "सर मुझे एक बात समझ नहीं आती है। बेचारा ड्रैगन चाय कैसे पीता होगा? क्योंकि फूंक मारता है तो चाय फिर से गर्म हो जाती होगी।"
+* [SFX]: Playful, bouncy comedic background music plays from the very beginning. A short sweeping sound transition rings right before his dialogue ends.
+* [Text on Screen]: "😁 Sochne Wali Baat Hain 😂" overlay at the top of the frame.
+STORY
+* [Visuals]: The camera stays on the speaker as he continues his animated rant, shifting from his hands to intense facial expressions, popping his eyes out wide for comedic effect at the end of the sentence.
+* [Dialogue]: "और सर बाजार में एक नींबू की कीमत ₹5 है, तो 100 नींबू की कीमत ₹500 हुए। तो 100 नींबू की ताकत वाला विम बार सिर्फ ₹10 में कैसे मिलती है? और सर पैसे से याद आया, जब हम बैंक से लोन लेकर नहीं चुकाते तो बैंक वालों को प्रॉब्लम क्यों होती है? जब कि उन्हें पहले से पता है कि हमारे पास पैसे नहीं है तभी तो उन्होंने लोन दिया।"
+* [SFX]: A sharp vine boom sound effect plays as the man widens his eyes aggressively.
+BRIDGE
+* [Visuals]: The man behind him suddenly steps in closer and pipes up to ask a genuine question about his loans, breaking the speaker's philosophical rant.
+* [Dialogue]:
+   * Man in Background: "भाई, लोन मिला कहाँ से? हमारा तो क्रेडिट स्कोर की वजह से हर बार रिजेक्ट हो जाता है।"
+   * Speaker: "अरे सर बहुत सिंपल है, आप उल्का पे..."
+* [SFX]: The background music takes a back seat to emphasize the question.
+* [Text on Screen]: "Oolka" brand logo appears in the top right corner.
+PRODUCT
+* [Visuals]: The blue Oolka app screen transitions into view, showcasing a smartphone user navigating through credit reports, scores tracking from low up to 801, and an AI chat assistant interface called "Dhruva". The man in the background drops his voice to a whisper to add extra details, leaning close to the speaker's ear.
+* [Dialogue]:
+   * Speaker: "...चेक कीजिए ना।"
+   * Man in Background: "उल्का?"
+   * Speaker: "हाँ सर, उल्का का AI आपके क्रेडिट रिपोर्ट को एनालाइज करके ये बताता है कि आपका क्रेडिट स्कोर क्यों कम है।"
+   * Man in Background: "(Whispering) चाहे बंद लोन एक्टिव दिख रहा हो या फिर EMI मिस हुई हो। उल्का आपके बिहाफ पे बैंक से नेगोशिएट भी करता है। ये आपका क्रेडिट रिपोर्ट बढ़ाने का सबसे बढ़िया उपाय है।"
+* [SFX]: Digital chime sound effect during the app's visual walkthrough.
+CTA (Call to Action)
+* [Visuals]: The speaker gets annoyed with the whisperer, pushes his face away, and faces back toward the microphone. He watches the man walk out of the frame before looking directly at the camera to deliver the final prompt. He then turns away to look for tea.
+* [Dialogue]:
+   * Speaker: "तू ही बोल ले! बड़ा आया ज्ञानी। ज्ञान देने आ गया आगे! अगर ₹500 उधार मांग लूँ ना, तो अभी गायब हो जाएगा। (Turns to camera) ये तो गया। आप भी जाइए, और उल्का ऐप डाउनलोड कीजिए। भाई चाय पिलाएगा?!"
+* [SFX]: Laugh track tracks play right as the friend disappears, accompanied by a cartoon slip sound effect. The comedic music builds up to a finish.
+If you have another video to transcribe or analyze, feel free to share it!
+*

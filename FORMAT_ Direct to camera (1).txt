@@ -1,0 +1,30 @@
+﻿FORMAT: Direct to camera
+
+
+
+
+HOOK
+* [Visuals]: Medium close-up shot of a young man wearing a dark green shirt, standing against a dark curtain background. He speaks energetically directly into the camera, using expressive hand gestures to grab the viewer's attention.
+* [Dialogue]: "क्या आप जब लोन के लिए अप्लाई करते हैं तो वो रिजेक्ट हो जाता है? इसका रीज़न ये हो सकता है कि आपकी क्रेडिट रिपोर्ट में कोई फेक लोन चल रहा हो।"
+* [SFX]: Clear, upfront vocals with no distracting background noise.
+* [Text on Screen]: None.
+STORY
+* [Visuals]: The man continues explaining his problem, looking visibly frustrated. The video quickly cuts to a comedic meme of a Tamil politician looking shocked/angry when a large loan amount is mentioned. It then cuts to a brief stock footage clip of a call center agent with a headset. Cutting back to the man, he looks defeated, and the video applies a black-and-white filter over him as he expresses his regret.
+* [Dialogue]: "मेरे साथ भी बिल्कुल यही हुआ था! मैंने जब लोन अप्लाई किया तो वो रिजेक्ट हो गया। चेक किया तो पता चला कि मेरे नाम पर 2 लाख से ज़्यादा का फेक लोन लिया हुआ है! [Meme Audio: "अरे यार..."] मैंने तो ऐसा कोई लोन लिया ही नहीं था, ये बोलकर जब मैंने बैंक को कॉल किया, तो उन्होंने 45 मिनट तक होल्ड पर रखा और कोई ढंग का रिस्पॉन्स नहीं दिया। फँस गया यार मैं..."
+* [SFX]: A comedic meme voice line plays during the politician cutaway. A dramatic, subtle sad sound effect plays when the screen turns black and white to emphasize his mistake.
+* [Text on Screen]: None.
+BRIDGE
+* [Visuals]: The video returns to full color. The man's expression changes from defeated to relieved as he introduces the solution. A quick screen recording flashes on the screen showing the Google Play Store page for the app.
+* [Dialogue]: "तभी मेरे दोस्त ने कहा, 'तू टेंशन क्यों ले रहा है? ओल्का (Oolka) नाम का एक ऐप है, तू उसे डाउनलोड कर ना।'"
+* [SFX]: A quick "swoosh" transition sound effect plays as the Google Play Store screenshot appears.
+* [Text on Screen]: Mobile interface showing "Oolka: AI Credit Score LevelUp" and an "Open" button on the Play Store.
+PRODUCT
+* [Visuals]: The scene transitions to a series of mobile screen recordings demonstrating the Oolka app. It shows an AI chat interface named "Dhruva" where the user types "Hi loan ka issue kaise fix karun?". The app automatically drafts an email to a bank regarding a fake loan dispute. The camera cuts back to the man explaining the process. Then, it shows the app's credit score meter analyzing and raising the score from a low number up to a green "941" (Excellent).
+* [Dialogue]: "पता है इस ओल्का ऐप ने क्या किया? मेरे नाम पर जितने भी फेक लोन थे, सबको डिटेक्ट करके बैंक को मेल डाला और डिस्प्यूट फाइल कर दिया। 15 से 20 दिन के अंदर मेरे नाम के सारे फेक लोन डिटेक्ट करके क्लियर कर दिए। और मेरा सिबिल स्कोर भी 620 से 710 हो गया, जिसके बाद जब मैंने पर्सनल लोन अप्लाई किया तो वो अप्रूव हो गया।"
+* [SFX]: Upbeat, modern electronic background music begins. Subtle digital typing sounds and interface notification chimes play as the app's features are highlighted on screen.
+* [Text on Screen]: Large, bold text overlays appear sequentially over the screen recording: "FAKE LOAN" followed by "DETECTED". The app interface shows "Dhruva", "Email draft ready", "Drafting Email for you", "Analysing Score", and "Excellent".
+CTA (Call to Action)
+* [Visuals]: The man is back on screen in the studio setup, pointing his finger and speaking directly to the viewer with a sense of urgency and encouragement. The video flashes the Oolka Google Play Store page one last time before ending on the man.
+* [Dialogue]: "आपकी क्रेडिट रिपोर्ट में एरर होना कोई बड़ी बात नहीं है, लेकिन उसे फिक्स न करना आपकी सबसे बड़ी गलती है। अभी तुरंत ओल्का ऐप डाउनलोड करें और अपनी क्रेडिट रिपोर्ट के एरर्स को फिक्स करें। लिंक बायो में है!"
+* [SFX]: The upbeat electronic background music continues through to the end of the video.
+* [Text on Screen]: Play Store interface showing "Oolka: AI Credit Score LevelUp" and "Install" buttons.

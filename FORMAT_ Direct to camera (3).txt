@@ -1,0 +1,28 @@
+﻿FORMAT: Direct to camera
+
+
+HOOK
+* [Visuals]: The video starts with a young man in a black "Black Panther" t-shirt laughing heartily with his hand on his chest. A graphic of an Indian Income Tax Department PAN card is superimposed at the top of the screen. The scene quickly cuts to him sitting on a bed, making an 'okay' hand gesture.
+* [Dialogue]: "अगर तुम्हारे पास पैन कार्ड है, तो तुम इज़ीली पता कर सकते हो कि तुम्हारा क्रेडिट स्कोर इतना कम क्यों है।"
+* [SFX]: The devotional song "Shri Krishna Govind Hare Murari" plays briefly for comedic effect during the initial laughing visual, followed by a quick whoosh transition sound.
+* [Text on Screen]: "अगर तुम्हारे पास PAN card है", "तो तुम easily पता कर सकते हो कि", "तुम्हारा credit score इतना कम क्यों है।"
+STORY
+* [Visuals]: The man is sitting on a bed with a floral patterned sheet against a vibrant green wall. He uses broad, expressive hand gestures to explain the general problem of finding out credit score issues.
+* [Dialogue]: "यह पता करने के लिए तुम किसी भी ऐप का यूज़ कर सकते हो..."
+* [SFX]: Upbeat, engaging background music begins.
+* [Text on Screen]: "यह पता करने के लिए", "तुम किसी भी app का use कर सकते हो"
+BRIDGE
+* [Visuals]: A screen recording of a mobile phone appears, showing the blue Oolka app launch screen. It then transitions to a chat interface showing an AI assistant named "Dhruva" explaining credit score details. The camera cuts back to the man sitting on the bed.
+* [Dialogue]: "...जैसे कि एक ऐप है ओल्का। उसका एआई टूल तुम्हें सब कुछ बता देगा कि तुम्हारा क्रेडिट स्कोर इतना कम क्यों है।"
+* [SFX]: A digital interface 'pop' sound effect plays when the app is introduced.
+* [Text on Screen]: "Oolka 24x7 CIBIL expert", "कि तुम्हारा credit score इतना कम क्यों है।"
+PRODUCT
+* [Visuals]: The camera cuts to the man standing in front of a floral patterned wardrobe. There are quick push-in/pull-out camera movements to emphasize his points as he talks about fake loans. He then sits back down on the bed, gesturing enthusiastically as he provides social proof about the app's creators.
+* [Dialogue]: "और बस यही नहीं, अगर तुम्हारे नाम से कोई फेक लोन चला रहा है, तो ओल्का का एआई उसके अगेंस्ट एक्शन लेने के लिए बैंक को तुम्हारी तरफ से खुद मेल लिखकर भेज देगा। तुम्हारे जैसे लाखों लोग ओल्का ऐप यूज़ करते हैं अपनी फाइनेंशियल प्रॉब्लम को ठीक करने के लिए। और एक खास बात, यह ऐप आईआईटी (IIT) के लड़कों ने बनाया है।"
+* [SFX]: Continuous upbeat background music. Fast "swoosh" sound effects accompany the quick camera zooms and scene cuts.
+* [Text on Screen]: "और बस यही नहीं, अगर तुम्हारे नाम से", "कोई fake loan चला रहा है", "तो Oolka का AI उसके against", "action लेने के लिए bank को", "mail लिखकर भेज देगा।", "तुम्हारे जैसे लाखों लोग", "Oolka app use करते हैं", "अपने financial problem को", "ठीक करने के लिए।", "और एक खास बात, यह app IIT के", "लड़कों ने बनाया है।"
+CTA (Call to Action)
+* [Visuals]: The man points directly into the camera lens with a sense of urgency. An overlay of the Google Play Store page for "Oolka: AI Credit Score App" appears over him. The video then cuts to a final solid blue end-screen featuring a smartphone displaying the Oolka app interface and a prominent yellow "INSTALL NOW" button.
+* [Dialogue]: "तो अभी डाउनलोड करो ओल्का ऐप और उसकी एआई से पूछो तुम्हारे सारे फाइनेंशियल प्रॉब्लम का सलूशन। (Voiceover changes to a formal female voice) इन्स्टॉल नाउ पे क्लिक करें और ओल्का ऐप डाउनलोड करें।"
+* [SFX]: The background music resolves. A clicking sound effect plays as the final screen appears.
+* [Text on Screen]: "तो अभी download करो", "Oolka app और उसकी AI से पूछो", "तुम्हारे सारे financial", "problem का solution", "Oolka 24x7 Credit Score Expert", "INSTALL NOW".

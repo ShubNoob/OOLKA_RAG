@@ -1,0 +1,54 @@
+﻿FORMAT: SKIT
+
+
+
+
+HOOK
+* [Visuals]: Two young men (one wearing glasses and a white shirt with a backpack, the other holding a ledger) walk aggressively down a dusty street towards a residential gate. They knock and swing the gate open to find a guy in a green Adidas polo leaning casually against the doorframe.
+* [Dialogue]:
+   * Glasses Guy: "Aaj loan ka paisa wapas lekar hi rahenge!" (Today we will get our loan money back!)
+   * Ledger Guy: "Haa!" (Yes!)
+   * Green Shirt: "Sir ab loan lene aaye hain? Ha toh bank jao yaha pe loan nahi milta."
+   * Glasses Guy: "Aye sir! Hum loan ka paisa wapas lene aaye hain."
+   * Green Shirt: "Wapas lena tha toh diya hi kyun tha?"
+   * Glasses Guy: "Arey jab tumhe zaroorat thi!"
+   * Green Shirt: "Ab toh nahi hai na zaroorat."
+   * Glasses Guy: "Arey toh ab humein hai zaroorat!"
+   * Green Shirt: "Toh tum bhi loan lelo."
+* [SFX]: Fast-paced, determined walking footsteps. A loud rattle as the metal gate is opened. A comedic pause/silence when the green shirt guy flawlessly uses reverse logic.
+* [Text on Screen]: A persistent header overlay at the top reads: "🫣Loan walo ki samasya🫣" (The problem with loan guys).
+STORY
+* [Visuals]: The Glasses Guy gets frustrated, pointing his finger aggressively as he threatens the debtor. The Green Shirt guy dismisses him with a hand wave. When the interest rate is revealed, the Glasses Guy looks utterly baffled, counting on his fingers to explain the math to the clueless debtor.
+* [Dialogue]:
+   * Glasses Guy: "Sir aap aisa karoge toh hum aapka ghar seize kar denge!"
+   * Green Shirt: "Kar do, mera ghar hai hi nahi, kiraye pe rehta hu."
+   * Glasses Guy: "Dekhiye sir aap aisa karoge toh aapko koi bhi loan nahi dega."
+   * Green Shirt: "Chahiye bhi nahi, maine dusre app se le liya."
+   * Glasses Guy: "Hain? Kitne interest pe?"
+   * Green Shirt: "28 percent pe!"
+   * Glasses Guy: "28 percent?! Abe gadhe, 8 percent pe toh humne diya tha! 1 lakh ke loan pe hum 8,000 hi lete, ab usko 28,000 dena!"
+   * Green Shirt: "Hain? Matlab 20,000 ka nuksan?!"
+   * Glasses Guy: "Fir iske baad koi loan dega hi nahi. Credit score kam hua toh interest badha, aur kam hua toh koi loan dega hi nahi! Abhi bhi waqt hai score theek kar le."
+* [SFX]: Comedic 'boing' or slip sound when the debtor reveals he lives on rent. A dramatic 'vine boom' or record scratch when he proudly announces the "28 percent" interest rate. An anxious, ticking audio cue begins as the financial reality of the ruined credit score sets in.
+* [Text on Screen]: The same header overlay remains: "🫣Loan walo ki samasya🫣".
+BRIDGE
+* [Visuals]: The Green Shirt guy drops his arrogant attitude completely. He looks genuinely panicked, leaning in close to the Glasses Guy for help. The Glasses Guy immediately drops his aggressive loan-collector persona and becomes a helpful advisor.
+* [Dialogue]:
+   * Green Shirt: "Ab kaise theek karu?" (How do I fix this now?)
+   * Glasses Guy: "Arey Oolka se!" (With Oolka!)
+* [SFX]: A quick 'whoosh' or 'pop' sound effect transitions the tone from a comedic sketch to a helpful product feature.
+* [Text on Screen]: The Oolka brand logo appears in the top left corner with the text: "Oolka 24x7 CIBIL expert".
+PRODUCT
+* [Visuals]: The Glasses Guy pulls out his smartphone, showing the screen to the debtor. A digital screen-recording overlay appears on the screen showing the actual Oolka app interface. The UI highlights features like "Report Summary," "Boost your credit score plan," and "On-time Payments." Both actors look at the phone screen enthusiastically.
+* [Dialogue]:
+   * Glasses Guy: "Ye dekh, iska AI feature credit profile analyze karta hai. Aur credit score badhake, purane loan ko lender se negotiate karke kam se kam interest pe le aata hai. Aur yahi nahi, credit score badhega toh loan milne mein aasaani hogi. Aur kam interest wale achhe loans ke option pata chalenge jisme paise bhi bachenge!"
+* [SFX]: Upbeat, informative background music plays. Soft 'ding' sound effects trigger as the app UI scrolls and different features (like the 98% on-time payment score) are highlighted on screen.
+* [Text on Screen]: "Oolka 24x7 CIBIL expert" remains on the top left. The app UI clearly displays internal text like "Credit Card Usage" and "Report Summary."
+CTA (Call to Action)
+* [Visuals]: The Green Shirt guy smiles widely, visibly relieved, and shakes the Glasses Guy's hand in deep gratitude. The moment of peace is immediately broken when the Glasses Guy asks for his money. The Green Shirt guy's face instantly drops to a scowl; he yells his final line and violently slams the metal gate directly in their faces.
+* [Dialogue]:
+   * Green Shirt: "Bhai thank you yaar! Agar loan nahi milega toh main aage ghar kaise lunga."
+   * Glasses Guy: "Chalo theek hai, ab humara loan wapas do."
+   * Green Shirt: "Abe toh bank ja na, yaha pe loan nahi milta!"
+* [SFX]: A warm 'success' chime during the handshake to signify the Oolka problem-solving. A loud, sharp metallic 'CLANG' as the gate is aggressively shut. The video ends abruptly.
+* [Text on Screen]: "🫣Loan walo ki samasya🫣" and "Oolka 24x7 CIBIL expert" persist until the video cuts to black.

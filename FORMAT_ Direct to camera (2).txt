@@ -1,0 +1,28 @@
+﻿FORMAT: Direct to camera
+
+
+HOOK
+* [Visuals]: A serious-looking bank manager in a white shirt and tie sits behind a wooden desk in a professional bank office setting, speaking directly to two men sitting across from him. The top right corner shows the Oolka logo.
+* [Dialogue]: "अगर क्रेडिट स्कोर 800 से ऊपर है तो हर बैंक लोन दे देगा।"
+* [SFX]: No specific sound effects, just the clear voice of the manager in a quiet office environment.
+* [Text on Screen]: "अगर Credit Score 800 से ऊपर है तो हर बैंक loan दे देगा"
+STORY
+* [Visuals]: The camera stays focused on the manager. He gestures with his hands to emphasize the negative consequences.
+* [Dialogue]: "लेकिन अगर 600 से नीचे हुआ तो कोई बैंक आपका चेहरा तक नहीं देखेगा।"
+* [SFX]: None.
+* [Text on Screen]: "लेकिन अगर 600 से नीचे हुआ तो कोई बैंक आपका चेहरा तक नहीं देखेगा"
+BRIDGE
+* [Visuals]: The manager leans forward slightly, looking confident, and points to offer a solution. The screen is split horizontally. The top half shows the manager, and the bottom half shows a smartphone opening the Google Play Store to the Oolka app.
+* [Dialogue]: "इसलिए उल्का ऐप डाउनलोड करो।"
+* [SFX]: None.
+* [Text on Screen]: "इसलिए Oolka app डाउनलोड करो"
+PRODUCT
+* [Visuals]: The bottom half of the screen continues to show a mobile phone recording. It opens the Oolka app and demonstrates its features. It shows the "AI Powered Credit Score Tools", the credit score meter analyzing data, and an AI chat assistant named "Dhruva" writing a dispute email for an active loan. The top half still shows the manager explaining the app.
+* [Dialogue]: "यह एक एआई पावर्ड फाइनेंशियल ऐप है, जिसमें एक फीचर है उल्का एआई प्लस। जिसमें यह सारे एक्टिव लोन्स एक ही स्क्रीन पर दिखा देगा, फेक लोन्स को ढूंढेगा और बैंक से बंद करवाएगा, और आपका सिबिल स्कोर इम्प्रूव करेगा।"
+* [SFX]: None.
+* [Text on Screen]: "ये एक AI पावर्ड financial app है जिसमें एक फीचर है Oolka AI plus जिसमें ये सारे एक्टिव loans एक ही स्क्रीन पे दिखा देगा fake loans को ढूंढेगा और बैंक से बंद करवाएगा और आपका CIBIL स्कोर इम्प्रूव करेगा"
+CTA (Call to Action)
+* [Visuals]: The video cuts back to the full-screen view of the bank manager. He points his finger to emphasize his advice. Then, it cuts to a final screen with the Oolka logo, "Your 24/7 CIBIL Expert", "Oolka AI Plus", and a "Download Now!" button.
+* [Dialogue]: "अगर आपका भी स्कोर लो है या 750 प्लस करना चाहते हो, तो उल्का ऐप डाउनलोड करो।"
+* [SFX]: None.
+* [Text on Screen]: "अगर आपका भी स्कोर लो है या 750 प्लस करना चाहते हो तो Oolka app download करो"

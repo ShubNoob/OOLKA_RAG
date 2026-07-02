@@ -1,0 +1,40 @@
+﻿FORMAT: SKIT
+HOOK
+* [Visuals]: The video opens with a scenic, close-up shot of water gushing out of an agricultural irrigation pipe into an open field under a bright sun.
+* [Dialogue]: (No speech, only background sounds)
+* [SFX]: The sound of running water from the pump blends into soft, emotional background music.
+STORY
+* [Visuals]: The camera cuts to a farmer wearing a white traditional outfit and a headwrap (turban), walking behind his wife in a purple dress who is carrying a yellow sack. He addresses her, and she looks back hopeful. Their young son walks up to join them, offering to help. Suddenly, a dramatic transition occurs as the sky darkens. It begins raining heavily, with artificial lightning flashing over the wife's face. The field gets completely flooded, showing water-logged palm trees. The farmer falls to his knees in despair, crying out as his wife and son kneel beside him in shared grief.
+* [Dialogue]:
+   * Farmer: "सुनो, पूरे खेत में बीज डल गए।"
+   * Wife: "इस बार अच्छी फसल हो जाए फिर हमारा घर संभल जाएगा।"
+   * Son: "बाबा, मैं भी आपकी यहां पर हेल्प करूंगा।"
+   * Farmer: "मौसम कैसे बदल गया?"
+   * Wife: "बारिश से तो हमारी सारी फसल बह जाएगी!"
+   * Farmer: "पूरे खेत में पानी-पानी हो गया! देखो पूरे खेत में... अरे हम तो बर्बाद हो गए!"
+   * Wife & Son: "अब हम क्या करेंगे?"
+* [SFX]: Dramatic thunderclap and lightning crackle sound effects. Heavy rain sound effects layer over a sorrowful, crying vocal track as the family weeps.
+BRIDGE
+* [Visuals]: The scene jumps to a Honda showroom/office. The farmer, now with his wife wearing a pink dress and a white head covering, and their son, stands before a loan officer sitting at a desk typing on a computer. The officer turns around with a disappointed look. The farmer and his family are next seen walking dejectedly along the side of a highway. Another man wearing a blue kurta by a green tractor notices them and calls out.
+* [Dialogue]:
+   * Farmer: "सर, मुझे लोन चाहिए था।"
+   * Loan Officer: "भैया, आपका सिबिल बहुत कम है। आपको लोन नहीं मिलेगा।"
+   * Man in Blue: "अरे श्याम जी! कहां से आ रहे हो?"
+   * Farmer: "क्या बताएं अरविंद जी, बारिश में पूरी फसल खत्म हो गई। अब दोबारा खेती करना है, लेकिन लोन नहीं मिल पा रहा है।"
+* [SFX]: Loud keyboard typing sounds, followed by a dramatic "thud" sound effect when the officer rejects the loan application.
+PRODUCT
+* [Visuals]: The man in blue smiles and confidently gestures while bringing out his smartphone. A large "Oolka" logo graphic pops up on screen. He addresses his phone's voice assistant feature. The video transitions to a close-up screen recording of a mobile application interface showing the Oolka app running an "AI Powered Credit Score Tools" routine. The screen demonstrates an automated AI assistant named "Dhruva" checking a credit report, discovering an incorrectly active old loan, drafting an email to a bank team, and successfully boosting a credit score meter from a low level up to 801 (Excellent). The camera cuts back to the farmer and his family smiling with relief.
+* [Dialogue]:
+   * Man in Blue: "लोन लेने से पहले तुझे 'ओल्का' (Oolka) चेक करना चाहिए था! ओल्का से पूछते हैं। हे ओल्का! मुझे लोन नहीं मिल पा रहा है, सिबिल कम है, और ब्याज भी कम रखना है।"
+   * AI Voice: "मैंने आपकी क्रेडिट प्रोफाइल देखी, आपका स्कोर 550 है। रिपोर्ट में पुराना लोन जो आपने पे कर दिया था, वो अभी भी एक्टिव दिखा रहा है। मैं ऑटोमेटिक मेल करके इसे क्लोज करवाता हूं। इससे आपका क्रेडिट स्कोर 800+ हो सकता है और कम इंटरेस्ट पे लोन मिलने में आसानी होगी।"
+   * Farmer: "ये ओल्का से सिबिल बढ़ता है?!"
+   * Man in Blue: "अब जाकर ओल्का डाउनलोड कर लें!"
+* [SFX]: Futuristic digital interface chimes, keyboard typing sound effects, and an uplifting transitional sound effect as the credit score shoots up.
+* [Text on Screen]: "Oolka" logo graphic, mobile app interface showing automated credit analysis screens and email drafts to "Kotak Mahindra Bank Team".
+CTA (Call to Action)
+* [Visuals]: The scene switches to a vibrant, green sugarcane field under a bright sky. The farmer and his wife are standing together smiling happily, while their son carries fresh crops in the background. The farmer holds up a bunch of greens and addresses the camera directly. The Oolka app logo overlay stays cleanly on screen.
+* [Dialogue]:
+   * Farmer: "अगर आप भी सिबिल स्कोर और लोन से परेशान हो, तो कमेंट में करो 'Oolka'। DM में आपको इसका लिंक मिल जाएगा!"
+* [SFX]: Cheerful, optimistic concluding marketing music.
+* [Text on Screen]: "Oolka" brand logo.
+*

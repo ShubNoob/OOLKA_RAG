@@ -1,0 +1,30 @@
+﻿FORMAT: MPOV/NotebookPOV/BoardPOV
+
+
+
+
+HOOK
+* [Visuals]: The video starts with a close-up, first-person view of someone holding a smartphone in their left hand, navigating an active phone call screen. Their thumb hovers near the screen. The background is a dark, patterned surface (like a mousepad).
+* [Dialogue]: "भाई, ये 18% पर लोन मिल रहा है."
+* [SFX]: There is no prominent background music in this section. The audio consists of a clear, direct voice.
+* [Text on Screen]: "bhai 18% par"
+STORY
+* [Visuals]: The camera remains in the same first-person perspective, focused on the smartphone. The user's hand shifts slightly as they continue to speak to the person on the other end of the line.
+* [Dialogue]: "ले लूँ क्या?"
+* [SFX]: The audio is a continuous dialogue with no additional sound effects.
+* [Text on Screen]: None.
+BRIDGE
+* [Visuals]: The video cuts abruptly to a different smartphone screen. The phone is now held with two hands. The screen displays the "Oolka" application, showing a credit score dashboard with a score of "813" and the text "EXCELLENT". The user's right hand gestures towards the screen with an open palm.
+* [Dialogue]: "अब मैं इसे कैसे बताऊँ?"
+* [SFX]: A subtle transition sound or shift in audio ambiance might be present, but the primary audio is the continuous narration.
+* [Text on Screen]: "ab main ise kaise bataoon?"
+PRODUCT
+* [Visuals]: The video continues to show the Oolka app interface. The user's right hand points to the "813" credit score. The screen then cuts to a "Great progress!" page within the app, highlighting score improvements and new alerts. It then cuts to a chat interface with an AI assistant named "Dhruva", showing a conversation about loan interest rates and drafting an email to a bank. The user scrolls through the chat.
+* [Dialogue]: "अगर ये 'Oolka' ऐप यूज़ करता तो उसे यह सेम लोन 18% की जगह 14% में मिल जाता। तो यह 'Oolka' ऐप है, इसमें तुम्हें इसका AI तुम्हारे क्रेडिट स्कोर को बढ़ाने में हेल्प करता है। सारे लोन्स और EMI एक ही जगह दिखा देता है और यह भी बताता है कि अगर मुझे इतना का लोन लेना है तो कितना इंटरेस्ट रेट लगेगा। और अगर तुमने ज़्यादा इंटरेस्ट रेट पे लोन ले लिए हैं, तो उसे कम भी करवा देता है।"
+* [SFX]: The narration continues clearly. No prominent background music or sound effects are present.
+* [Text on Screen]: "app use karta to", "use yah same", "18% ki jagah", "14% mein mil jata.", "Oolka", "ismein tumhein iska", "AI", "tumhare credit score", "badhane mein help karta hai.", "sare loans aur EMI", "hi jagah dikha deta hai", "aur yah bhi batata hai ki", "agar mujhe itna ka", "to kitna", "rate lagega.", "ke liye hain", "to use kam bhi karva deta hai."
+CTA (Call to Action)
+* [Visuals]: The video cuts to a screen showing the "Oolka: AI Credit Score App" page on the Google Play Store. The user's thumb scrolls down the page, showing the "Uninstall" and "Update" buttons, and then the app's ratings.
+* [Dialogue]: "अगर तुम्हें भी लोन लेना है तो एक बार 'Oolka' ऐप को ज़रूर चेक करना।"
+* [SFX]: The narration concludes.
+* [Text on Screen]: "agar tumhein bhi", "to ek bar", "app ko zaroor check karna."

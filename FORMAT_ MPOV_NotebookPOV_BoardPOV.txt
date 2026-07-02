@@ -1,0 +1,30 @@
+﻿FORMAT: MPOV/NotebookPOV/BoardPOV
+
+
+
+
+HOOK
+* [Visuals]: A close-up, first-person shot of a person's hand writing on a "MACHO SPORTO" branded notebook. The pen points to an equation showing "10,000 -> 7,500". The camera is focused on the notebook page.
+* [Dialogue]: "बस एक मेल डालने से मेरी ईएमआई इतने से इतनी हो गई।"
+* [SFX]: There is no prominent background music in this section. The audio consists of a clear, direct voice.
+* [Text on Screen]: "bas ek mail daalne se", "meri EMI itne se itni"
+STORY
+* [Visuals]: The camera remains focused on the notebook. The person writes "6 months ago," then "Personal Loan," and finally "Credit Score: 600". The person then writes "24%" and circles it.
+* [Dialogue]: "तो हुआ ये, 6 महीने पहले मुझे पर्सनल लोन लेना था, और मेरा क्रेडिट स्कोर उस समय 600 था। तो 24 के ब्याज पर लोन ले लिया।"
+* [SFX]: The continuous sound of a pen writing on paper.
+* [Text on Screen]: "to hua yah", "6 mahine pahle", "mujhe personal loan", "lena tha", "aur mera credit score", "us samay 600 tha", "to 24 ke byaaj par", "loan le liya"
+BRIDGE
+* [Visuals]: The video cuts to a smartphone screen displaying the Oolka app's AI chat interface, named "Dhruva". The chat shows a prompt about a 10 Lakh personal loan becoming a burden. The AI responds with strategies to reduce the loan burden.
+* [Dialogue]: "फिर मैंने उल्का चलाना चालू किया, और इसके एआई ने मेरे क्रेडिट स्कोर को बढ़ाने में हेल्प करी।"
+* [SFX]: No specific sound effects are present, only the continuous narration.
+* [Text on Screen]: "phir maine Oolka chalana", "chaalu kiya", "aur iske AI ne", "mere credit score ko", "badhaane mein help kari"
+PRODUCT
+* [Visuals]: The smartphone screen continues to show the chat interface. The person scrolls through the AI's response, which details strategies like budget planning, longer tenure options, and adopting budgeting habits. The screen then cuts back to the notebook, where the pen points to the "10,000 -> 7,500" equation again. The person then points a "thumbs up" gesture.
+* [Dialogue]: "फिर इसने ही मुझे बताया कि आपके लोन का इंटरेस्ट रेट कम हो सकता है, एक मेल से। तो क्या, मैंने मेल करवा दिया। इसने खुद मेल लिखा और बैंक को भेज दिया। अब मेरी ईएमआई जो 10,000 की थी, अब वो 7,500 की हो गई है।"
+* [SFX]: No specific sound effects.
+* [Text on Screen]: "phir isne hi mujhe", "bataya ki aapke loan ka", "interest rate", "kam ho sakta hai", "ek mail se", "to kya", "maine mail karva diya", "isne khud mail likha", "aur bank ko bhej diya", "ab meri EMI jo", "10000 ki thi", "ab vo 7500 ki ho gayi hai"
+CTA (Call to Action)
+* [Visuals]: The video transitions to a solid blue screen with the Oolka logo at the top left, the text "24x7 Credit Score Expert" below it, and a phone screen displaying a credit score of 768. Below the phone is a bright yellow "INSTALL NOW" button.
+* [Dialogue]: "तो आप भी एक बार उल्का ऐप जरूर ट्राय करें। (Voiceover changes to a formal female voice) इन्स्टॉल नाउ पे क्लिक करें और ओल्का ऐप डाउनलोड करें।"
+* [SFX]: The narration concludes. A clicking sound effect is heard as the "INSTALL NOW" button is mentioned.
+* [Text on Screen]: "to aap bhi ek baar", "Oolka app zarur try karen", "Oolka", "24x7 Credit Score Expert", "INSTALL NOW"

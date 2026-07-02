@@ -1,0 +1,28 @@
+﻿FORMAT: AI
+
+
+HOOK
+* [Visuals]: A CGI-animated character shaped like a menacing, brown sack of money with sharp teeth and glowing red eyes stands in a bank vault. The word "LOAN" is stamped on its belly. The camera is stationary and focuses on the character as it gestures aggressively.
+* [Dialogue]: "मैं लोन हूँ रे! तुझे अभी खर्चे दे दूँगा।"
+* [SFX]: The character speaks with a deep, echoing, evil voice. Ominous background music plays.
+* [Text on Screen]: None.
+STORY
+* [Visuals]: The money bag character's eyes widen, and it raises its arms as if to attack. The camera then cuts to a menacing red credit card character wrapped in chains, with sharp teeth and a bag of money on its head, also in the bank vault. It gestures menacingly. The scene then cuts to a third character, a rusted, angry-looking metallic meter with "Credit Score" written on it, standing in a messy office full of "REJECTED" stamps.
+* [Dialogue]: "पर जब हर महीने तेरी आधी सैलरी नोचूँगा, तब रोते रहेगा। तुझे ऐसी औकात दिखाऊँगा कि रातों की नींद उड़ जाएगी रे! (Credit Card Character): मैं क्रेडिट कार्ड हूँ रे! मुझे पेमेंट के लिए यूज़ करके मज़े ले रहा है? ले ले, ले ले बेटा। अगले महीने जब मेरा बिल आएगा, अपने दोस्तों से उधार मांगता फिरेगा। हाँ! (Credit Score Character): मैं क्रेडिट स्कोर हूँ रे! तेरे पूरे ज़िंदगी के सपने मेरी मुट्ठी में हैं।"
+* [SFX]: The ominous music continues. The characters' voices are distorted and menacing. Chain clinking sounds accompany the credit card character, and metallic clanking sounds accompany the credit score character. The credit score character lets out an evil laugh.
+* [Text on Screen]: None.
+BRIDGE
+* [Visuals]: The credit score character continues to laugh and gesture menacingly. Suddenly, a bright blue light flashes, and a friendly, animated smartphone character with large, expressive eyes and red sneakers kicks the credit score character in the face, knocking it over. The phone character lands confidently, and the word "Oolka" appears on its screen.
+* [Dialogue]: "(Credit Score Character): मुझे खुश रखेगा, तो तेरे मज़े करा दूँगा। और मुझे कम कर दिया तो बैंक तो क्या, सब्ज़ीवाला भी तुझे उधार नहीं देगा। हा हा हा! (Oolka Phone Character): मैं उल्का ऐप हूँ।"
+* [SFX]: The ominous music stops abruptly. A comedic "punch" sound effect plays as the phone character kicks the credit score character. Upbeat, friendly background music begins.
+* [Text on Screen]: "Oolka" is displayed prominently on the phone's screen.
+PRODUCT
+* [Visuals]: The Oolka phone character is surrounded by floating holographic screens showing credit scores, graphs, and financial data. The character points to the screens as it explains its features. An "800+ Credit Score" graphic bursts with confetti. The camera pans around the character, showing more screens displaying loan details, EMI reminders, and credit card tracking.
+* [Dialogue]: "मेरा एआई तुम्हारी क्रेडिट हिस्ट्री को एनालाइज़ करता है, स्टेप-बाय-स्टेप बताता है, जिससे तुम्हारा क्रेडिट स्कोर 800 से ज़्यादा हो जाएगा। सारे क्रेडिट कार्ड्स और लोन्स की जानकारी एक ही स्क्रीन पर दिख जाएगी। चाहे ईएमआई की डेट हो, लोन अमाउंट हो, या ईएमआई रिमाइंडर देना हो..."
+* [SFX]: Upbeat, informative background music continues. Digital interface sound effects accompany the appearance of the holographic screens. A celebratory "tada" sound plays when the "800+" graphic appears.
+* [Text on Screen]: "Oolka", "800+ Credit Score", "Credit Score", "Credit Track", "Payment Due", "EMI Reminders", "Loan".
+CTA (Call to Action)
+* [Visuals]: The camera zooms in on the friendly Oolka phone character's smiling face as it gives a thumbs up. The background screens fade out, and a new set of screens showing payment due and EMI details appear. The character points at the screens. The video ends with a close-up of the Oolka logo on the phone screen with a sparkling animation.
+* [Dialogue]: "...मुझे आज ही डाउनलोड करो! और मैं तुम्हें इन तीनों से छुटकारा दिलाऊंगा।"
+* [SFX]: The upbeat music fades out. A final, satisfying "ding" sound effect plays as the Oolka logo sparkles.
+* [Text on Screen]: "Oolka", "Payment Due", "EMI", "Credit Score".

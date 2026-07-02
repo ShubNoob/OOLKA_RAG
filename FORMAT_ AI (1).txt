@@ -1,0 +1,28 @@
+﻿FORMAT: AI
+
+
+HOOK
+* [Visuals]: A CGI-animated, menacing red credit card character with sharp teeth, glowing eyes, and chains wrapped around it stands in front of a large bank vault. The character holds a sack of money on its head. The camera slowly zooms in as it speaks.
+* [Dialogue]: "मैं क्रेडिट कार्ड हूँ रे! मुझे पेमेंट के लिए यूज़ करके मज़े ले रहा है? ले ले, ले ले बेटा।"
+* [SFX]: The credit card character speaks with an evil, echoing voice. The sound of chains clinking is heard. Ominous background music plays.
+* [Text on Screen]: None.
+STORY
+* [Visuals]: The camera continues to zoom in closer to the evil red credit card's face. Its eyes glow brighter and it gestures menacingly with its hands.
+* [Dialogue]: "अगले महीने जब मेरा बिल आएगा, अपने दोस्तों से उधार मांगता फिरेगा। हाँ!"
+* [SFX]: The evil voice and ominous music continue.
+* [Text on Screen]: None.
+BRIDGE
+* [Visuals]: A bright blue light flashes, transitioning the scene to a friendly, animated smartphone character with large, expressive eyes and red sneakers. The phone displays the word "Oolka" on its screen. The background is a warm, inviting living room setting. The Oolka phone character gives a thumbs up.
+* [Dialogue]: "मैं उल्का ऐप हूँ।"
+* [SFX]: The ominous music stops abruptly and is replaced by upbeat, friendly background music. A "swoosh" sound effect accompanies the transition.
+* [Text on Screen]: "Oolka" is displayed prominently on the phone's screen.
+PRODUCT
+* [Visuals]: The Oolka phone character is surrounded by floating holographic screens showing credit scores, graphs, and financial data. The character points to the screens as it explains its features. A "800+ Credit Score" graphic bursts with confetti. The camera pans around the character, showing more screens displaying loan details, EMI reminders, and credit card tracking.
+* [Dialogue]: "मेरा एआई तुम्हारी क्रेडिट हिस्ट्री को एनालाइज़ करता है, स्टेप-बाय-स्टेप बताता है, जिससे तुम्हारा क्रेडिट स्कोर 800 से ज़्यादा हो जाएगा। सारे क्रेडिट कार्ड्स और लोन्स की जानकारी एक ही स्क्रीन पर दिख जाएगी। चाहे ईएमआई की डेट हो, लोन अमाउंट हो, या ईएमआई रिमाइंडर देना हो..."
+* [SFX]: Upbeat, informative background music continues. Digital interface sound effects accompany the appearance of the holographic screens. A celebratory "tada" sound plays when the "800+" graphic appears.
+* [Text on Screen]: "Oolka", "800+ Credit Score", "Credit Score", "Credit Track", "Payment Due", "EMI Reminders".
+CTA (Call to Action)
+* [Visuals]: The camera zooms in on the friendly Oolka phone character's smiling face as it gives another thumbs up. The background screens fade out. The video ends on a close-up of the Oolka logo on the phone screen.
+* [Dialogue]: "...मुझे आज ही डाउनलोड करो और मैं तुम्हें इन सब से छुटकारा दिलाऊंगा।"
+* [SFX]: The upbeat music fades out. A final, satisfying "ding" sound effect plays as the Oolka logo appears.
+* [Text on Screen]: "Oolka" is displayed on the phone's screen.
